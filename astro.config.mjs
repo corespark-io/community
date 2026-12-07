@@ -6,6 +6,7 @@ import { defineConfig } from 'astro/config';
 import icon from "astro-icon";
 import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro';
 import { pwaConfig } from './src/pwa-config.ts';
+import { tileCachePattern } from './src/utils/basemap.ts';
 
 // https://astro.build/config
 export default defineConfig({
@@ -57,10 +58,17 @@ export default defineConfig({
       globPatterns: ['**/*.{css,js,html,png,ico,txt,webp,json,woff,woff2}'],
       runtimeCaching: [
         {
-          urlPattern: /^https:\/\/[a-z]\.basemaps\.cartocdn\.com\/.*/, // Cache map tiles from CartoDB
+          urlPattern: tileCachePattern(), // Cache OpenFreeMap tiles, styles, sprites and fonts
           handler: 'StaleWhileRevalidate',
           options: {
             cacheName: 'map-tiles',
+            expiration: {
+              maxEntries: 500,
+              maxAgeSeconds: 60 * 60 * 24 * 30,
+            },
+            cacheableResponse: {
+              statuses: [0, 200],
+            },
           },
         },
         {
