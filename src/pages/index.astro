@@ -15,13 +15,13 @@ import "../styles/base.css";
   <div>
     <aside class="crisis-strip" aria-label="Crisis help">
       <p>
-        In crisis or need help right now? Call or text <a href="tel:988">988</a>. For an emergency or overdose, call
-        <a href="tel:911">911</a>.
+        In crisis or need help right now? Call or text <a href="tel:988" data-umami-event="crisis-call" data-umami-event-number="988">988</a>. For an emergency or overdose, call
+        <a href="tel:911" data-umami-event="crisis-call" data-umami-event-number="911">911</a>.
       </p>
     </aside>
     <section class="hero-section">
       <div class="hero-content">
-        <h1 class="gradient-text">Welcome to the Corespark Community Center</h1>
+        <h1 class="gradient-text">Welcome to Blue Ridge Help</h1>
         <p class="subtitle">
           Your central hub for free, accessible help in Northwest North Carolina
           and Southwest Virginia: food, treatment and recovery, housing,
@@ -107,24 +107,6 @@ import "../styles/base.css";
       <a href="/contribute/" class="cta-button is-secondary">
         Learn How to Contribute
       </a>
-
-      <section class="page-section" id="about">
-        <h2>A <span class="gradient-text">Corespark</span> Initiative</h2>
-        <p>
-          Corespark is a technology partner dedicated to supporting our
-          neighbors. We believe in using our skills to strengthen our community,
-          and this virtual center is just one way we're giving back to the
-          regions we call home.
-        </p>
-        <a
-          href="https://corespark.io"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="cta-button is-secondary"
-        >
-          Learn more about Corespark
-        </a>
-      </section>
     </section>
 
     <style>
@@ -249,9 +231,9 @@ import "../styles/base.css";
         margin: 1rem auto 0;
         padding: 0.75rem 1rem;
         max-width: 900px;
-        border: 2px solid var(--error-color);
+        border: 2px solid var(--alert-color);
         border-radius: 12px;
-        background: var(--error-color-soft);
+        background: var(--alert-color-soft);
         text-align: center;
       }
 

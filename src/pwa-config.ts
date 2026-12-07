@@ -1,6 +1,6 @@
 export const pwaConfig = {
-  name: "The Corespark Community Center for NW NC & SW VA",
-  shortName: "Community Center",
+  name: "Blue Ridge Help",
+  shortName: "Blue Ridge Help",
   themeColor: "#0066d6",
   backgroundColor: "#ffffff",
   description:

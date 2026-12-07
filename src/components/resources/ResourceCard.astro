@@ -11,7 +11,8 @@ const { entry, headingLevel = "h3" } = Astro.props;
 const d = entry.data;
 const Heading = headingLevel;
 const tel = toTelHref(d.phone);
-const mapsHref = d.address ? `https://www.openstreetmap.org/search?query=${encodeURIComponent(d.address)}` : null;
+const slug = entry.id.split("/").pop();
+const mapsHref = d.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.address)}` : null;
 ---
 
 <article class="card resource-card" id={entry.id.split("/").pop()}>
@@ -27,7 +28,14 @@ const mapsHref = d.address ? `https://www.openstreetmap.org/search?query=${encod
             {mapsHref && (
               <>
                 {" "}
-                <a href={mapsHref} rel="noopener" target="_blank">
+                <a
+                  href={mapsHref}
+                  rel="noopener"
+                  target="_blank"
+                  data-umami-event="map"
+                  data-umami-event-category={d.category}
+                  data-umami-event-listing={slug}
+                >
                   View on map<span class="visually-hidden"> for {d.name} (opens in a new tab)</span>
                 </a>
               </>
@@ -40,7 +48,7 @@ const mapsHref = d.address ? `https://www.openstreetmap.org/search?query=${encod
       d.phone && (
         <>
           <dt>Phone</dt>
-          <dd>{tel ? <a href={tel}>{d.phone}</a> : d.phone}</dd>
+          <dd>{tel ? <a href={tel} data-umami-event="call" data-umami-event-category={d.category} data-umami-event-listing={slug}>{d.phone}</a> : d.phone}</dd>
         </>
       )
     }
@@ -49,7 +57,7 @@ const mapsHref = d.address ? `https://www.openstreetmap.org/search?query=${encod
         <>
           <dt>Email</dt>
           <dd>
-            <a href={`mailto:${d.email}`}>{d.email}</a>
+            <a href={`mailto:${d.email}`} data-umami-event="email" data-umami-event-category={d.category} data-umami-event-listing={slug}>{d.email}</a>
           </dd>
         </>
       )
@@ -59,7 +67,14 @@ const mapsHref = d.address ? `https://www.openstreetmap.org/search?query=${encod
         <>
           <dt>Website</dt>
           <dd>
-            <a href={d.website} rel="noopener" target="_blank">
+            <a
+              href={d.website}
+              rel="noopener"
+              target="_blank"
+              data-umami-event="website"
+              data-umami-event-category={d.category}
+              data-umami-event-listing={slug}
+            >
               Visit {d.name} website<span class="visually-hidden"> (opens in a new tab)</span>
             </a>
           </dd>

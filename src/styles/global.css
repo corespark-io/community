@@ -59,6 +59,8 @@
 	/* State */
 	--error-color: #b3261e;
 	--error-color-soft: #f9dedc;
+	--alert-color: #b85c00;
+	--alert-color-soft: #fdebd5;
 	--positive-green: #1f7a3d;
 	--neutral-yellow: #8a5a00;
 
@@ -111,6 +113,8 @@
 
 		--error-color: #ff8a80;
 		--error-color-soft: #3d1f1d;
+		--alert-color: #f0a040;
+		--alert-color-soft: #3a2511;
 		--positive-green: #6fd08c;
 		--neutral-yellow: #f0c674;
 

@@ -1,8 +1,8 @@
 <aside id="crisis-banner" class="crisis-banner" aria-labelledby="crisis-heading">
   <h2 id="crisis-heading">In crisis or need help right now?</h2>
   <p>
-    Call or text <a href="tel:988">988</a> any time for free, confidential support. For a medical emergency or
-    overdose, call <a href="tel:911">911</a>.
+    Call or text <a href="tel:988" data-umami-event="crisis-call" data-umami-event-number="988">988</a> any time for free, confidential support. For a medical emergency or
+    overdose, call <a href="tel:911" data-umami-event="crisis-call" data-umami-event-number="911">911</a>.
   </p>
 </aside>
 
@@ -10,9 +10,9 @@
   .crisis-banner {
     margin: 1.5rem 0;
     padding: 1rem 1.25rem;
-    border: 2px solid var(--error-color);
+    border: 2px solid var(--alert-color);
     border-radius: 12px;
-    background: var(--error-color-soft);
+    background: var(--alert-color-soft);
     color: var(--color-text);
   }
   .crisis-banner h2 {

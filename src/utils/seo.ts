@@ -1,8 +1,8 @@
 import { BASE_URL } from "../consts.ts";
 import { toTelHref } from "./phone.ts";
 
-const SUFFIX = "Corespark Community Center";
-export const SITE_NAME = "Corespark Community Center";
+const SUFFIX = "Blue Ridge Help";
+export const SITE_NAME = "Blue Ridge Help";
 
 export function buildTitle(page: string): string {
   return page.includes(SUFFIX) ? page : `${page} | ${SUFFIX}`;
@@ -52,7 +52,7 @@ export function organizationJsonLd(): object {
     name: SITE_NAME,
     url: BASE_URL,
     logo: absoluteUrl("/android-chrome-512x512.png"),
-    parentOrganization: { "@type": "Organization", name: "Corespark", url: "https://corespark.io" },
+    sponsor: { "@type": "Organization", name: "Corespark", url: "https://corespark.io" },
   };
 }
 

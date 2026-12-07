@@ -1,10 +1,10 @@
 // Place any global data in this file.
 // You can import this data from anywhere in your site by using the `import` keyword.
 
-export const SITE_TITLE = "Community Services provided by Corespark";
+export const SITE_TITLE = "Blue Ridge Help";
 export const SITE_DESCRIPTION =
-  "A collection of free community services provided by Corespark to our neighbors and friends.";
-export const BASE_URL = "https://community.corespark.io";
+  "Free help for your neighbors in Northwest North Carolina and Southwest Virginia, sponsored by Corespark.";
+export const BASE_URL = "https://blueridgehelp.org";
 
 
 // Social Links

@@ -5,11 +5,11 @@ import { join } from "node:path";
 import { buildTo, htmlFiles, read } from "./helpers/build.ts";
 import { buildTitle, breadcrumbJsonLd, listingJsonLd, organizationJsonLd } from "../src/utils/seo.ts";
 
-const SITE = "https://community.corespark.io";
+const SITE = "https://blueridgehelp.org";
 
 test("buildTitle adds exactly one suffix", () => {
-  assert.equal(buildTitle("Housing & Shelters"), "Housing & Shelters | Corespark Community Center");
-  assert.equal(buildTitle("Guides | Corespark Community Center"), "Guides | Corespark Community Center");
+  assert.equal(buildTitle("Housing & Shelters"), "Housing & Shelters | Blue Ridge Help");
+  assert.equal(buildTitle("Guides | Blue Ridge Help"), "Guides | Blue Ridge Help");
 });
 
 test("breadcrumbJsonLd numbers items from 1 with absolute URLs", () => {
@@ -76,7 +76,7 @@ test("404 and the member verify page are noindex and stay out of the sitemap", (
 });
 
 test("robots.txt points at the sitemap index and the index lists the sitemap", () => {
-  assert.match(read(join(dist, "robots.txt")), /Sitemap: https:\/\/community\.corespark\.io\/sitemap-index\.xml/);
+  assert.match(read(join(dist, "robots.txt")), /Sitemap: https:\/\/blueridgehelp\.org\/sitemap-index\.xml/);
   assert.match(read(join(dist, "sitemap-index.xml")), /sitemap-0\.xml/);
 });
 

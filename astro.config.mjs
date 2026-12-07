@@ -12,7 +12,7 @@ import { tileCachePattern } from './src/utils/basemap.ts';
 export default defineConfig({
   // Whitespace compression drops the space between text and a following inline link
   compressHTML: false,
-  site: 'https://community.corespark.io',
+  site: 'https://blueridgehelp.org',
   integrations: [mdx(), sitemap({ filter: (page) => !/\/404\/?$/.test(page) && !page.includes('/members/verify'), lastmod: new Date() }), icon(), AstroPWA({
     mode: 'production',
     base: '/',
@@ -101,6 +101,6 @@ export default defineConfig({
   }),],
   base: '/',
   server: {
-    allowedHosts: ['corespark.io', 'community.corespark.io', 'web-dev.corespark.io', 'community-dev.corespark.io'],
+    allowedHosts: ['blueridgehelp.org', 'corespark.io', 'web-dev.corespark.io', 'community-dev.corespark.io'],
   },
 });

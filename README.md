@@ -1,12 +1,12 @@
-# **📍 Corespark Community Center**
+# **📍 Blue Ridge Help**
 
 <img
    src="./public/logo_w_text.webp"
-   alt="Corespark Logo"
+   alt="Blue Ridge Help logo"
    width="400"
 />
 
-Welcome to the official repository for the **Corespark Community Center**. This project is a free, open-source virtual hub built to connect our neighbors in **Northwest North Carolina** and **Southwest Virginia** with vital community resources.
+Welcome to the official repository for the **Blue Ridge Help**, sponsored by [Corespark](https://corespark.io). This project is a free, open-source virtual hub built to connect our neighbors in **Northwest North Carolina** and **Southwest Virginia** with vital community resources.
 
 Our mission is to use accessible technology to provide these resources to everyone. This project is, and will always be, **100% free**.
 
@@ -67,7 +67,7 @@ The project is a standard [Astro](https://astro.build/) application. As we add m
 │   ├── layouts/  
 │   │   └── Layout.astro    # Main site layout  
 │   └── pages/  
-│       ├── index.astro     # Homepage (Community Center)  
+│       ├── index.astro     # Homepage  
 │       ├── food-pantries.astro # The Food Pantry Locator page  
 │       └── ...             # New resource pages will go here  
 │  
@@ -175,7 +175,7 @@ Our first major resource is the Food Pantry Locator. To make contributing data a
 
 ## **Community Membership**
 
-The Corespark community offers free memberships to individuals and organizations who wish to participate in and contribute to our shared resources. This can be in the form of listing your organization (such as a food pantry) or signing up as a volunteer. Memberships help us maintain accurate records and ensure we have a method of verification.
+The Blue Ridge Help community offers free memberships to individuals and organizations who wish to participate in and contribute to our shared resources. This can be in the form of listing your organization (such as a food pantry) or signing up as a volunteer. Memberships help us maintain accurate records and ensure we have a method of verification.
 
 ### Obtaining Membership
 
@@ -193,13 +193,13 @@ The membership does not require anything from you beyond:
 
 ### Verification
 
-In the Corespark Community, we want to ensure that trustworthiness and reliability are upheld for all members. Therefore, we have a simple verification process in place to maintain the integrity of our community.
+In the Blue Ridge Help, we want to ensure that trustworthiness and reliability are upheld for all members. Therefore, we have a simple verification process in place to maintain the integrity of our community.
 
-Anybody has the ability to verify the membership status of an organization or individual by using our [Community Member Verification Tool](https://community.corespark.io/members/verify). This tool allows you to enter a member ID and see the current status of that member. 
+Anybody has the ability to verify the membership status of an organization or individual by using our [Community Member Verification Tool](https://blueridgehelp.org/members/verify). This tool allows you to enter a member ID and see the current status of that member. 
 
 ### Membership Expiration
 
-To keep our community active and engaged, memberships have an expiration date. Members will receive notifications as their expiration date approaches, prompting them to renew their membership. Expiration of membership can be found via the [Community Member Verification Tool](https://community.corespark.io/members/verify).
+To keep our community active and engaged, memberships have an expiration date. Members will receive notifications as their expiration date approaches, prompting them to renew their membership. Expiration of membership can be found via the [Community Member Verification Tool](https://blueridgehelp.org/members/verify).
 
 ### Reporting Members
 
@@ -233,9 +233,9 @@ Any member is able to appeal a report against them. To do so, please email [comm
 * Subject: `Appeal of Member Report - [Your Member Name or ID] - [Report ID]`
 * Body:
   ```
-  Dear Corespark Community Team,
+  Dear Blue Ridge Help Team,
   
-  I am writing to formally appeal the report filed against my membership in the Corespark Community. Below are the details of my membership and the report in question:
+  I am writing to formally appeal the report filed against my membership in the Blue Ridge Help. Below are the details of my membership and the report in question:
   
   - Member Name: [Your Member Name]
   - Member ID: [Your Member ID]

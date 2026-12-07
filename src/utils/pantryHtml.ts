@@ -88,17 +88,17 @@ export function contactHtml(data: PantryData): string {
   const site = safeUrl(data.contact?.website);
   if (site) {
     links.push(
-      `<a href="${escapeHtml(site)}" target="_blank" rel="noopener noreferrer">Visit website<span class="visually-hidden"> (opens in a new tab)</span></a>`,
+      `<a href="${escapeHtml(site)}" target="_blank" rel="noopener noreferrer" data-umami-event="pantry-website">Visit website<span class="visually-hidden"> (opens in a new tab)</span></a>`,
     );
   }
   const phone = data.contact?.phone?.trim();
   if (phone && !PLACEHOLDER.test(phone)) {
     const tel = toTelHref(phone);
-    links.push(tel ? `<a href="${escapeHtml(tel)}">Call ${escapeHtml(phone)}</a>` : `<span>Phone: ${escapeHtml(phone)}</span>`);
+    links.push(tel ? `<a href="${escapeHtml(tel)}" data-umami-event="pantry-call">Call ${escapeHtml(phone)}</a>` : `<span>Phone: ${escapeHtml(phone)}</span>`);
   }
   const email = data.contact?.email?.trim();
   if (email && !PLACEHOLDER.test(email) && email.includes("@")) {
-    links.push(`<a href="mailto:${escapeHtml(email)}">Email ${escapeHtml(email)}</a>`);
+    links.push(`<a href="mailto:${escapeHtml(email)}" data-umami-event="pantry-email">Email ${escapeHtml(email)}</a>`);
   }
   return links.length ? `<div class="pantry-contact">${links.join("")}</div>` : "";
 }

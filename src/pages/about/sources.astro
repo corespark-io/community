@@ -27,7 +27,7 @@ const guides = (await getCollection("guides")).sort((a, b) => a.data.title.local
       <h2 id="packet-heading">Surry County Office of Substance Abuse Recovery</h2>
       <p>
         Most of the listings in our resource categories come from the community resource packet created by the
-        <strong>Surry County Office of Substance Abuse Recovery</strong>, updated November 2023 (11/2023). Corespark
+        <strong>Surry County Office of Substance Abuse Recovery</strong>, updated November 2023 (11/2023). Blue Ridge Help
         compiled and organized those listings into this site and added guides, links and public information. We thank
         the office for the care it has put into helping our neighbors find help.
       </p>
@@ -40,8 +40,19 @@ const guides = (await getCollection("guides")).sort((a, b) => a.data.title.local
         >
       </address>
       <p>
-        Corespark Community Center is not affiliated with and is not endorsed by that office. Any mistakes in how we
+        Blue Ridge Help is not affiliated with and is not endorsed by that office. Any mistakes in how we
         present the information are ours.
+      </p>
+    </section>
+
+    <section aria-labelledby="sponsor-heading">
+      <h2 id="sponsor-heading">Sponsor</h2>
+      <p>
+        Blue Ridge Help is a project sponsored by
+        <a href="https://corespark.io" rel="noopener" target="_blank"
+          >Corespark<span class="visually-hidden"> (opens in a new tab)</span></a
+        >, a technology partner that builds and hosts this site for our neighbors.
+        <a href="/sponsors/">Read more about our sponsor</a>.
       </p>
     </section>
 
@@ -60,7 +71,7 @@ const guides = (await getCollection("guides")).sort((a, b) => a.data.title.local
 
     <section aria-labelledby="guides-heading">
       <h2 id="guides-heading">Sources for our guides</h2>
-      <p>Our guides are written by Corespark in our own words. Each one lists the sources it draws on.</p>
+      <p>Our guides are written by the Blue Ridge Help team in our own words. Each one lists the sources it draws on.</p>
       <ul>
         {
           guides.map((g) => (
@@ -120,7 +131,6 @@ const guides = (await getCollection("guides")).sort((a, b) => a.data.title.local
     font-style: normal;
     margin: 0 0 1rem;
     padding: 1rem 1.25rem;
-    border-left: 4px solid var(--accent-color);
     background: var(--color-background-soft);
   }
   li {

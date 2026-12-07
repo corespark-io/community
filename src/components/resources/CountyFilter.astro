@@ -13,7 +13,7 @@ const { counties } = Astro.props;
       <ul>
         {counties.map((c) => (
           <li>
-            <a href={`#county-${c}`}>{countyLabel(c)}</a>
+            <a href={`#county-${c}`} data-umami-event="county-jump" data-umami-event-county={c}>{countyLabel(c)}</a>
           </li>
         ))}
       </ul>

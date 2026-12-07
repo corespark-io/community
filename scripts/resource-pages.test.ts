@@ -60,3 +60,24 @@ test("category pages link to related categories", () => {
     assert.ok(html.includes(`href="/resources/${r}/"`), `related ${r}`);
   }
 });
+
+test("View on map links open Google Maps with the listing address", () => {
+  const html = read(join(dist, "resources", "treatment-detox", "index.html"));
+  const links = [...html.matchAll(/<a[^>]+href="([^"]+)"[^>]*>\s*View on map/g)].map((m) => m[1]);
+  assert.ok(links.length > 0, "expected at least one View on map link");
+  for (const href of links) {
+    assert.match(href, /^https:\/\/www\.google\.com\/maps\/search\/\?api=1&(amp;)?query=/);
+  }
+  assert.doesNotMatch(html, /openstreetmap\.org\/search/);
+});
+
+test("crisis banners use the orange alert colors, not the red error colors", async () => {
+  const { readFileSync } = await import("node:fs");
+  for (const f of ["src/components/resources/CrisisBanner.astro", "src/pages/index.astro"]) {
+    const src = readFileSync(f, "utf8");
+    const block = src.match(/\.crisis-(banner|strip)\s*\{[^}]*\}/)?.[0] ?? "";
+    assert.match(block, /var\(--alert-color\)/, f);
+    assert.match(block, /var\(--alert-color-soft\)/, f);
+    assert.doesNotMatch(block, /--error-color/, f);
+  }
+});

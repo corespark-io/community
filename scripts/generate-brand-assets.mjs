@@ -6,7 +6,7 @@
 // The heart artwork is unchanged; the neon gradient is replaced with flat brand colors:
 // everything is ink (near-black on light backgrounds, off-white on dark) except the
 // mountain, which is the primary blue (#0066D6 on light, #00B4D8 on dark).
-// The wordmark is "Corespark Community" in Inter 500, like the website's wordmark
+// The wordmark is "Blue Ridge Help" in Inter 500, like the website's wordmark
 // (near-black with a subtle blue offset shadow; off-white with a teal shadow on dark).
 import { readFileSync, writeFileSync } from "node:fs";
 import { chromium } from "@playwright/test";
@@ -119,7 +119,7 @@ const result = await page.evaluate(
       return c;
     };
 
-    // Wordmark: heart + "Corespark" / "Community"
+    // Wordmark: heart + "Blue Ridge" / "Help"
     const W = 1120;
     const H = 341;
     const wordmark = (ink, shadow, heart) => {
@@ -128,15 +128,19 @@ const result = await page.evaluate(
       x.imageSmoothingQuality = "high";
       x.drawImage(heart, 0, 0, H, H);
       x.textBaseline = "alphabetic";
-      const draw = (text, size, y) => {
+      // "Blue Ridge" on top; a smaller "Help" centered beneath it.
+      const draw = (text, size, y, centerOn) => {
         x.font = `500 ${size}px InterBrand`;
+        const left = centerOn ? centerOn.left + (centerOn.width - x.measureText(text).width) / 2 : H + 52;
         x.fillStyle = shadow;
-        x.fillText(text, H + 52 + 2, y + 2);
+        x.fillText(text, left + 2, y + 2);
         x.fillStyle = ink;
-        x.fillText(text, H + 52, y);
+        x.fillText(text, left, y);
       };
-      draw("Corespark", 150, 168);
-      draw("Community", 112, 300);
+      x.font = "500 124px InterBrand";
+      const top = { left: H + 52, width: x.measureText("Blue Ridge").width };
+      draw("Blue Ridge", 124, 185);
+      draw("Help", 84, 285, top);
       return c;
     };
     const light = wordmark("#111111", "#0066D6", hc);
