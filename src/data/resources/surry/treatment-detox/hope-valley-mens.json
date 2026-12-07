@@ -1,0 +1,18 @@
+{
+  "name": "Hope Valley (Men's)",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "105 County Home Rd., Dobson, NC 27017",
+  "phone": "(336) 386-8511",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "28 days",
+  "eligibilityNotes": "State funds and scholarships available",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

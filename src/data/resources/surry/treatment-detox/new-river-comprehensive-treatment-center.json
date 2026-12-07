@@ -1,0 +1,14 @@
+{
+  "name": "New River Comprehensive Treatment Center",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY",
+    "VA_GALAX"
+  ],
+  "address": "140 Lakespur Ln. Suite D, Galax, VA",
+  "phone": "276-293-5670",
+  "description": "Services: Substance Use, Medication Assisted Treatment.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

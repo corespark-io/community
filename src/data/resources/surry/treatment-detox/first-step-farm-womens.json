@@ -1,0 +1,17 @@
+{
+  "name": "First Step Farm (Women's)",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "200 Pete Luther Rd., Candler, NC 28715",
+  "phone": "(828) 667-0303",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women"
+  ],
+  "programLength": "1 year",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Daymark FBC Iredell",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "524 Signal Hill Drive Ext., Statesville, NC 28625",
+  "phone": "(704) 871-1045",
+  "description": "Detox facility; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "7-10 days",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

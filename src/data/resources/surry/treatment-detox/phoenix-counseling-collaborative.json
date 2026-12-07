@@ -1,0 +1,13 @@
+{
+  "name": "Phoenix Counseling Collaborative",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "306 N. White St., Dobson, NC",
+  "phone": "336-443-4076",
+  "description": "Services: Substance Use, Mental Health, Medication Assisted Treatment.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

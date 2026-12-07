@@ -1,0 +1,17 @@
+{
+  "name": "First Step Farm (Men's)",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "109 First Step Farm Dr., Candler, NC 28715",
+  "phone": "(828) 665-5604",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "1 year",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

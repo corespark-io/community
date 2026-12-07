@@ -1,0 +1,13 @@
+{
+  "name": "Daymark Recovery Services",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "847 Westlake Dr., Mount Airy, NC",
+  "phone": "336-783-6919",
+  "description": "Services: Mental Health, Substance Use, Medication Assisted Treatment.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

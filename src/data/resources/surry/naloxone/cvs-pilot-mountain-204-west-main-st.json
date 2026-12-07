@@ -1,0 +1,13 @@
+{
+  "name": "CVS",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "204 West Main St., Pilot Mountain, NC",
+  "phone": "336-368-4747",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

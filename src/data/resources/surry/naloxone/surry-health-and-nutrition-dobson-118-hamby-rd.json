@@ -1,0 +1,13 @@
+{
+  "name": "Surry Health and Nutrition",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "118 Hamby Rd., Dobson, NC",
+  "phone": "336-401-8400",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

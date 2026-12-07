@@ -1,0 +1,17 @@
+{
+  "name": "Grace Home (Hebron Colony-Women's)",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "501 Ltd Rd., Vance, SC 29163",
+  "phone": "(828) 963-4842",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women"
+  ],
+  "programLength": "13 weeks",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

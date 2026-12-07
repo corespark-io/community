@@ -1,0 +1,17 @@
+{
+  "name": "Ground 40",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "303 Dale St., Monroe, NC 28112",
+  "phone": "(704) 883-5185",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "6 months + transitional housing",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

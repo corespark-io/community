@@ -1,0 +1,13 @@
+{
+  "name": "PQA Healthcare",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "701 S. Main St., Dobson, NC",
+  "phone": "336-356-2600",
+  "description": "Services: Substance Use, Intervention.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

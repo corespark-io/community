@@ -1,0 +1,19 @@
+{
+  "name": "Doves Nest",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "2855 West Blvd, Charlotte, NC 28208",
+  "phone": "(704) 392-9818",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women",
+    "Children"
+  ],
+  "programLength": "120 days + 2 years transitional housing",
+  "eligibilityNotes": "Children age 5-11",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

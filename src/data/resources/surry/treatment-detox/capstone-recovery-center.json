@@ -1,0 +1,17 @@
+{
+  "name": "Capstone Recovery Center",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "418 W. Innes St., Salisbury, NC 28144",
+  "phone": "(704) 749-0797",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women"
+  ],
+  "programLength": "9 months",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

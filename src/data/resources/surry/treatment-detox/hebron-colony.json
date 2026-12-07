@@ -1,0 +1,17 @@
+{
+  "name": "Hebron Colony",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "356 Old Turnpike Rd., Boone, NC 28607",
+  "phone": "(828) 963-4842",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "10 weeks",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

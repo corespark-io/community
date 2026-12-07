@@ -1,0 +1,13 @@
+{
+  "name": "Easter Seals UCP",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "414 West Lebanon St., Mount Airy, NC",
+  "phone": "336-789-9492",
+  "description": "Services: Mental Health, Substance Use, Developmental Disabilities.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

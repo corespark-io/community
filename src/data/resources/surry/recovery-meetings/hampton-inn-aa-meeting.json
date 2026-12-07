@@ -1,0 +1,13 @@
+{
+  "name": "Hampton Inn AA Meeting",
+  "category": "recovery-meetings",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "2029 Rockford St., Mount Airy, NC",
+  "hours": "Sunday 10:00 AM",
+  "description": "AA meeting at the Hampton Inn. Open discussion.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

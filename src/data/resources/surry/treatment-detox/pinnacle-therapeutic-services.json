@@ -1,0 +1,13 @@
+{
+  "name": "Pinnacle Therapeutic Services",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1300 N. Bridge St. Suite 104, Elkin, NC",
+  "phone": "336-874-2475",
+  "description": "Services: Substance Use, Mental Health, Medication Assisted Treatment.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

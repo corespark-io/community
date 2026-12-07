@@ -1,0 +1,13 @@
+{
+  "name": "Newcomers Zoom Meeting (NA)",
+  "category": "recovery-meetings",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "website": "https://us02web.zoom.us/j/8262976886",
+  "hours": "Tuesday 7:00 PM",
+  "description": "Online NA meeting for newcomers. Zoom password: recovery.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

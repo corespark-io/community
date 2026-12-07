@@ -1,0 +1,18 @@
+{
+  "name": "Daymark FBC Davidson",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1104-B S Main St, Lexington, NC 27292",
+  "phone": "(336) 300-8826",
+  "description": "Detox facility; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "7-10 days",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

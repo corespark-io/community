@@ -1,0 +1,13 @@
+{
+  "name": "Bridge St. Pharmacy",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "North Bridge St., Elkin, NC",
+  "phone": "336-835-3131",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

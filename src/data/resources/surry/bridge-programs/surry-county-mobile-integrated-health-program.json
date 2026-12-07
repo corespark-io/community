@@ -1,0 +1,13 @@
+{
+  "name": "Surry County Mobile Integrated Health Program",
+  "category": "bridge-programs",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-374-8363",
+  "description": "This bridge program allows a paramedic to assess an individual and, if they qualify, the individual can be dosed daily for up to 7 days with Suboxone at no cost. A second contact number for the program is 336-401-5931.",
+  "cost": "No cost",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

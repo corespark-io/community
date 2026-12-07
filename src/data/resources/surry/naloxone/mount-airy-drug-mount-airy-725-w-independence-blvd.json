@@ -1,0 +1,13 @@
+{
+  "name": "Mount Airy Drug",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "725 W. Independence Blvd., Mount Airy, NC",
+  "phone": "336-786-5506",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

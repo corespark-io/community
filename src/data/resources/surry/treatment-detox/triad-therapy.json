@@ -1,0 +1,13 @@
+{
+  "name": "Triad Therapy",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "172 West Independence Blvd., Mount Airy, NC",
+  "phone": "336-648-8585",
+  "description": "Services: Mental Health, Substance Use, Medication Assisted Treatment.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

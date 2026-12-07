@@ -1,0 +1,18 @@
+{
+  "name": "Forsyth County BHUC",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "650 N. Highland Ave. Suite 110, Winston-Salem, NC 27101",
+  "phone": "(336) 955-8430",
+  "description": "Detox facility; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "Up to 23 hours, until placement is made",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

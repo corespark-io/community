@@ -1,0 +1,17 @@
+{
+  "name": "Living Free Ministries",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1230 Walnut Grove Ln., Snow Camp, NC 27349",
+  "phone": "(336) 376-5066",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "6 months",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

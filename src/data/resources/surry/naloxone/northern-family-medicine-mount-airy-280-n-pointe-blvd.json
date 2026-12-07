@@ -1,0 +1,13 @@
+{
+  "name": "Northern Family Medicine",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "280 N. Pointe Blvd., Mount Airy, NC",
+  "phone": "336-786-4133",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

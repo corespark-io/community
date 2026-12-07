@@ -1,0 +1,13 @@
+{
+  "name": "Surry Rural Health",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "113 Scenic Outlet Ln. Suite 2, Mount Airy, NC",
+  "phone": "336-352-4900",
+  "description": "Services: Substance Use, Mental Health, Medication Assisted Treatment, General Medical.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

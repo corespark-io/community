@@ -1,0 +1,20 @@
+{
+  "name": "Old Vineyard",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "3637 Old Vineyard Rd, Winston-Salem, NC 27104",
+  "phone": "(336) 794-3550",
+  "description": "Detox facility; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women",
+    "Children"
+  ],
+  "programLength": "5-10 days",
+  "eligibilityNotes": "Children age 12-17 can receive treatment",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

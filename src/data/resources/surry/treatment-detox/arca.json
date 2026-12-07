@@ -1,0 +1,18 @@
+{
+  "name": "ARCA",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "5755 Shattalon Dr., Winston-Salem, NC 27107",
+  "phone": "(336) 784-9470",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "14-30 days",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

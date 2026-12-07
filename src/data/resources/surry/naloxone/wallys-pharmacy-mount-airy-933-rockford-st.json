@@ -1,0 +1,13 @@
+{
+  "name": "Wally's Pharmacy",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "933 Rockford St., Mount Airy, NC",
+  "phone": "336-789-9089",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

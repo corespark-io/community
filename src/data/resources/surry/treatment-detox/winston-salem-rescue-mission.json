@@ -1,0 +1,17 @@
+{
+  "name": "Winston-Salem Rescue Mission",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "718 North Trade St., Winston-Salem, NC 27101",
+  "phone": "336-232-7687",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "90 days",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

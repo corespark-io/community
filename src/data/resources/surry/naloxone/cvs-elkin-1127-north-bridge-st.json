@@ -1,0 +1,13 @@
+{
+  "name": "CVS",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1127 North Bridge St., Elkin, NC",
+  "phone": "336-835-3529",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

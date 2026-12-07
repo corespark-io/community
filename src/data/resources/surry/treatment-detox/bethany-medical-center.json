@@ -1,0 +1,13 @@
+{
+  "name": "Bethany Medical Center",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1908 Caudle Dr., Mount Airy, NC",
+  "phone": "336-883-0029",
+  "description": "Services: Substance Use, Mental Health, Medication Assisted Treatment, General Medical.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}
