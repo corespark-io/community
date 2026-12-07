@@ -59,6 +59,15 @@ export default defineConfig({
       ],
       clientsClaim: false,
       globPatterns: ['**/*.{css,js,html,png,ico,txt,webp,json,woff,woff2}'],
+      globIgnores: ['**/404.html'],
+      // Astro pages are emitted as "<dir>/index.html" but the PWA plugin lists them as "<dir>".
+      // Browsers request "/<dir>/", which Workbox only maps to "<dir>/index.html".
+      manifestTransforms: [
+        (entries) => ({
+          manifest: entries.map((e) => (/^[^.]+$/.test(e.url) && e.url !== '/' ? { ...e, url: `${e.url}/index.html` } : e)),
+          warnings: [],
+        }),
+      ],
       runtimeCaching: [
         {
           urlPattern: tileCachePattern(), // Cache OpenFreeMap tiles, styles, sprites and fonts

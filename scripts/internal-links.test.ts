@@ -42,7 +42,7 @@ test("anchor targets used by county filters exist on their pages", () => {
 test("header links Resources, Guides and Food Pantries on every page", () => {
   const html = read(join(dist, "index.html"));
   const nav = html.match(/<nav aria-label="Primary"[\s\S]*?<\/nav>/)?.[0] ?? "";
-  for (const href of ["/resources/", "/guides/", "/food-pantries"]) assert.ok(nav.includes(`href="${href}"`), href);
+  for (const href of ["/resources/", "/guides/", "/food-pantries/"]) assert.ok(nav.includes(`href="${href}"`), href);
 });
 
 test("footer links the sources page and every resource category", () => {
@@ -74,4 +74,17 @@ test("home page links every category, the guides, and shows the crisis strip", (
 test("food pantry page links to related resources", () => {
   const html = read(join(dist, "food-pantries", "index.html"));
   for (const slug of ["housing-shelters", "utilities-energy"]) assert.ok(html.includes(`href="/resources/${slug}/"`), slug);
+});
+
+test("internal page links end in a slash so they match precached pages and canonical URLs", () => {
+  const bad = new Set<string>();
+  for (const file of htmlFiles(dist)) {
+    for (const m of read(file).matchAll(/\shref="(\/[^"#?]*)"/g)) {
+      const href = m[1];
+      if (href.startsWith("//") || href === "/" || href.endsWith("/")) continue;
+      if (/\.[a-z0-9]+$/i.test(href)) continue; // files such as /logo.webp, /manifest.webmanifest
+      bad.add(href);
+    }
+  }
+  assert.deepEqual([...bad], []);
 });

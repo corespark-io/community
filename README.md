@@ -60,9 +60,10 @@ The project is a standard [Astro](https://astro.build/) application. As we add m
 │   │   │   └── Search.astro  
 │   │   └── ...  
 │   ├── data/  
-│   │   └── pantries/       # Data for the Food Pantry Locator  
-│   │       ├── nc/         # Organized by /state/county  
-│   │       └── va/  
+│   │   ├── pantries/       # Data for the Food Pantry Locator  
+│   │   │   ├── nc/         # Organized by /state/county  
+│   │   │   └── va/  
+│   │   └── resources/      # Resource listings, by county/category  
 │   ├── layouts/  
 │   │   └── Layout.astro    # Main site layout  
 │   └── pages/  
@@ -74,6 +75,52 @@ The project is a standard [Astro](https://astro.build/) application. As we add m
 ├── astro.config.mjs        # Astro configuration  
 └── package.json            # Project dependencies
 ```
+
+## **Resource Directory**
+
+Resource listings (treatment, housing, utilities, prescriptions, jobs, free meals and more) live in `src/data/resources/<county>/<category>/<name>.json`. Each file is one listing and is validated at build time by `src/content/resourceSchema.ts`. Categories are defined in `RESOURCE_CATEGORIES` in `src/consts.ts`.
+
+### **Adding a listing**
+
+1. Create a file such as `src/data/resources/surry/housing-shelters/example-house.json`.
+2. Fill it in using the fields below. Leave out anything you cannot confirm. Do not guess phone numbers or coordinates.
+3. Run `npm test`. It checks the schema, phone numbers, and every built page.
+
+```json
+{
+  "name": "Example House",
+  "category": "housing-shelters",
+  "counties": ["NC_SURRY"],
+  "address": "1 Main St., Mount Airy, NC 27030",
+  "phone": "336-555-0100",
+  "website": "https://example.org",
+  "hours": "Monday-Friday 9:00 AM-5:00 PM",
+  "description": "What this organization offers, in plain language.",
+  "eligibilityNotes": "Who can use it and what to bring.",
+  "source": { "name": "Where this information came from", "url": "https://example.org" }
+}
+```
+
+| Field | Required | Notes |
+| --- | --- | --- |
+| `name` | yes | |
+| `category` | yes | A slug from `RESOURCE_CATEGORIES` |
+| `counties` | yes | One or more keys from `SERVICE_AREAS` (e.g. `NC_SURRY`) |
+| `description` | yes | Plain language, one or two sentences |
+| `source` | yes | `{ name, url? }`; credit where the listing came from |
+| `address`, `phone`, `website`, `email`, `hours` | no | `website` must be a full `https://` URL; a phone number with a single dialable number becomes a tap-to-call link |
+| `latitude`, `longitude` | no | Only if you are certain |
+| `eligibilityNotes`, `populations`, `programLength`, `cost` | no | |
+
+### **Guides**
+
+Guides are MDX files in `src/content/guides/`. Each needs a `title`, a `description` under 160 characters, an `updated` date, at least one `https` entry in `sources`, and optional `related` resource category slugs. Write in plain language and cite primary sources.
+
+### **Testing and checks**
+
+* `npm test` runs the unit and build tests (schema, links, SEO, spacing, brand tokens).
+* `npm run a11y` builds the site and runs axe (WCAG 2.2 AA) on every page in light and dark mode at 320px and 1280px. It must report zero violations.
+* Set `PUBLIC_UMAMI_WEBSITE_ID` (see `.env.example`) at build time to enable analytics. Without it no analytics script is included.
 
 ## **Featured Project: Food Pantry Locator**
 
