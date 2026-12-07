@@ -59,3 +59,8 @@ export function organizationJsonLd(): object {
 export function websiteJsonLd(): object {
   return { "@context": "https://schema.org", "@type": "WebSite", name: SITE_NAME, url: BASE_URL };
 }
+
+/** Serializes JSON-LD for an inline script tag; "<" is escaped so text can never close the tag. */
+export function jsonLdScript(ld: object): string {
+  return JSON.stringify(ld).replace(/</g, "\\u003c");
+}

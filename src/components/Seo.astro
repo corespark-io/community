@@ -1,6 +1,6 @@
 ---
 import { pwaConfig } from "../pwa-config";
-import { buildTitle, absoluteUrl } from "../utils/seo.ts";
+import { buildTitle, absoluteUrl, jsonLdScript } from "../utils/seo.ts";
 
 interface Props {
   title: string;
@@ -39,4 +39,4 @@ const imageUrl = absoluteUrl(image);
 <meta name="twitter:image" content={imageUrl} />
 
 <link rel="sitemap" href="/sitemap-index.xml" />
-{jsonLd.map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
+{jsonLd.map((ld) => <script type="application/ld+json" set:html={jsonLdScript(ld)} />)}

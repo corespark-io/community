@@ -109,3 +109,9 @@ test("every file under src/data/resources validates against the schema", () => {
   }
   assert.deepEqual(problems, []);
 });
+
+test("schema only accepts http(s) URLs for websites and sources", () => {
+  assert.ok(!resourceSchema.safeParse({ ...valid, website: "javascript:alert(1)" }).success);
+  assert.ok(!resourceSchema.safeParse({ ...valid, source: { name: "x", url: "data:text/html,hi" } }).success);
+  assert.ok(resourceSchema.safeParse({ ...valid, website: "https://example.org" }).success);
+});

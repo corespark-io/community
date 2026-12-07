@@ -108,3 +108,10 @@ test("llms.txt and the manifest are present and well formed", () => {
   const manifest = JSON.parse(read(join(dist, "manifest.webmanifest")));
   assert.ok(manifest.description && manifest.lang);
 });
+
+test("JSON-LD text cannot break out of its script tag", async () => {
+  const { jsonLdScript } = await import("../src/utils/seo.ts");
+  const out = jsonLdScript({ name: "</script><script>alert(1)</script>" });
+  assert.ok(!out.includes("</script>") && !out.includes("<"));
+  assert.equal(JSON.parse(out).name, "</script><script>alert(1)</script>");
+});
