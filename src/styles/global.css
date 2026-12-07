@@ -207,6 +207,10 @@ svg {
 	color: var(--color-anti-text);
 }
 
+[hidden] {
+	display: none !important;
+}
+
 .container {
 	width: 100%;
 	max-width: 1200px;

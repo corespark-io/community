@@ -106,3 +106,7 @@ test("text is not clipped to a gradient", () => {
   );
   assert.deepEqual(offenders, []);
 });
+
+test("the hidden attribute always wins over component display rules", () => {
+  assert.match(css, /\[hidden\]\s*\{\s*display:\s*none\s*!important;?\s*\}/);
+});
