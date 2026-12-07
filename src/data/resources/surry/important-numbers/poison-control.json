@@ -1,0 +1,14 @@
+{
+  "name": "Poison Control",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "1-800-222-1222",
+  "description": "Free, confidential help from poison experts, 24 hours a day, for poisonings and medication mix-ups. Call 911 if the person is unconscious, not breathing or having a seizure.",
+  "website": "https://www.poison.org",
+  "source": {
+    "name": "America's Poison Centers",
+    "url": "https://www.poison.org"
+  }
+}

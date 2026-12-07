@@ -1,0 +1,12 @@
+{
+  "name": "Medicaid Transportation",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8790",
+  "description": "Local phone number for Medicaid Transportation.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

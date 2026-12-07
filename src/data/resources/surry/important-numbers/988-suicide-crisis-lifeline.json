@@ -1,0 +1,14 @@
+{
+  "name": "988 Suicide & Crisis Lifeline",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "988",
+  "description": "Call or text 988, any time, for free and confidential support if you or someone you know is in emotional distress or crisis, including thoughts of suicide or a substance use crisis.",
+  "website": "https://988lifeline.org",
+  "source": {
+    "name": "988 Suicide & Crisis Lifeline",
+    "url": "https://988lifeline.org"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Surry County Sheriff's Office",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8900",
+  "description": "Local phone number for Surry County Sheriff's Office.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Meals on Wheels",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-786-6155",
+  "description": "Local phone number for Meals on Wheels.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

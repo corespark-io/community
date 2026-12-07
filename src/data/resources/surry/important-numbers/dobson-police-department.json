@@ -1,0 +1,12 @@
+{
+  "name": "Dobson Police Department",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-356-8161",
+  "description": "Local phone number for Dobson Police Department.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

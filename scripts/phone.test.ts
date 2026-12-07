@@ -29,3 +29,10 @@ test("returns null for placeholders, empties and unusable values", () => {
 test("returns null when two numbers are given in one string", () => {
   assert.equal(toTelHref("336-401-8270 or 336-401-8271"), null);
 });
+
+test("three-digit service numbers (988, 911, 211) become tel links", () => {
+  assert.equal(toTelHref("988"), "tel:988");
+  assert.equal(toTelHref(" 911 "), "tel:911");
+  assert.equal(toTelHref("211"), "tel:211");
+  assert.equal(toTelHref("123"), null);
+});

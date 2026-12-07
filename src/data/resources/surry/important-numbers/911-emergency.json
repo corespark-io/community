@@ -1,0 +1,13 @@
+{
+  "name": "911 Emergency",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "911",
+  "description": "For any emergency, including an overdose, a medical emergency, a fire or a crime in progress. Give your location first.",
+  "source": {
+    "name": "Federal Communications Commission",
+    "url": "https://www.fcc.gov/consumers/guides/911-wireless-services"
+  }
+}

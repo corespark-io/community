@@ -7,6 +7,7 @@ export function toTelHref(raw: string | null | undefined): string | null {
   if (!raw) return null;
   const value = raw.trim();
   if (!value) return null;
+  if (/^(211|311|411|511|611|711|811|911|988)$/.test(value)) return `tel:${value}`;
 
   const extMatch = value.match(/\s*(?:x|ext\.?|extension)\s*(\d{1,6})\s*$/i);
   const ext = extMatch?.[1];

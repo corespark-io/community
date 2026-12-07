@@ -1,0 +1,12 @@
+{
+  "name": "Department of Social Services (Food stamps / Medicaid)",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8700",
+  "description": "Local phone number for Department of Social Services (Food stamps / Medicaid).",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

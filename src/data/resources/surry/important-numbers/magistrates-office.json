@@ -1,0 +1,12 @@
+{
+  "name": "Magistrates Office",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-386-8631",
+  "description": "Local phone number for Magistrates Office.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Register of Deeds",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8150",
+  "description": "Local phone number for Register of Deeds.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}
