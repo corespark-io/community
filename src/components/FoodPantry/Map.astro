@@ -59,7 +59,7 @@ const allPantries = Object.entries(pantryModules).map(
 ---
 
 <div class="container">
-  <h2 class="gradient-text">Food Pantry Locations</h2>
+  <h1 class="gradient-text">Food Pantry Locations</h1>
   <p>
     This map displays the locations of food pantries in our community. Use the
     search and filter options below to find a pantry that meets your needs.
@@ -1072,9 +1072,10 @@ const allPantries = Object.entries(pantryModules).map(
       }
 
       .legend-toggle {
-        background: rgba(255, 255, 255, 0.95);
-        color: var(--text-color);
-        border: 1px solid #e6e6e6;
+        background: var(--card-bg);
+        color: var(--color-text);
+        border: 1px solid var(--color-border-hover);
+        min-height: 44px;
         padding: 6px 10px;
         border-radius: 8px;
         cursor: pointer;
@@ -1085,7 +1086,7 @@ const allPantries = Object.entries(pantryModules).map(
 
       .legend-toggle[aria-expanded="true"] {
         background: var(--accent-color);
-        color: var(--light-color);
+        color: var(--color-anti-text);
       }
 
       .legend-content {

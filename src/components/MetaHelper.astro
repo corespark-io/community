@@ -14,13 +14,14 @@ interface Props {
   locale?: string;
   twitter?: string;
   canonical?: string;
+  noindex?: boolean;
 }
 
 const props = Astro.props as Props;
 const site = import.meta.env.SITE || (Astro as any).site || 'https://community.corespark.io';
 const baseName = pwaConfig?.name ?? 'Corespark Community Center';
 
-const pageTitle = props.title ? `${props.title} | ${baseName}` : baseName;
+const pageTitle = props.title ? `${props.title} | Corespark Community Center` : baseName;
 const description = props.description ?? pwaConfig?.description ?? '';
 const pathname = props.pathname ?? String((Astro as any).url?.pathname ?? '/');
 const canonical = props.canonical ?? `${site}${pathname.startsWith('/') ? pathname : '/' + pathname}`;
@@ -54,7 +55,7 @@ if (props.published || props.updated) {
 <link rel="canonical" href={canonical} />
 <meta name="description" content={description} />
 <meta name="keywords" content={keywords} />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content={props.noindex ? "noindex, nofollow" : "index, follow"} />
 <meta name="theme-color" content={pwaConfig?.themeColor ?? '#ffffff'} />
 
 <meta property="og:type" content={type} />

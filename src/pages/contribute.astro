@@ -4,8 +4,11 @@ import Layout from "../layouts/Layout.astro";
 import "../styles/base.css";
 ---
 
-<Layout title="Contribute">
-  <main>
+<Layout
+  title="Contribute"
+  description="Help your neighbors by donating, volunteering, sharing a resource or contributing code to the Corespark Community Center."
+>
+  <div>
     <section class="hero-section">
       <div class="hero-content">
         <h1 class="gradient-text">Get Involved</h1>
@@ -31,14 +34,9 @@ import "../styles/base.css";
               </span>
             </p>
           </div>
-          <a
-            href="#"
-            class="disabled cta-button"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <span class="disabled cta-button" role="link" aria-disabled="true">
             Coming Soon
-          </a>
+          </span>
           <small class="card-note">
             (Grow this resource with a one-time or recurring donation)
           </small>
@@ -87,7 +85,7 @@ import "../styles/base.css";
         Virginia. Thank you for being part of this community.
       </p>
     </section>
-  </main>
+  </div>
 
   <style>
     /* Styles are consistent with your homepage for a unified look */
@@ -186,7 +184,9 @@ import "../styles/base.css";
 
     .disabled {
       pointer-events: none;
-      opacity: 0.6;
+      background: var(--color-background-mute);
+      color: var(--color-text-soft);
+      border: 2px dashed var(--color-border-hover);
     }
 
     /* CTA Button Styles */
@@ -195,7 +195,7 @@ import "../styles/base.css";
       width: 100%;
       padding: 0.75rem 1.5rem;
       background-color: var(--accent-color, blue);
-      color: white;
+      color: var(--color-anti-text);
       text-decoration: none;
       font-weight: 600;
       border-radius: 8px;
@@ -220,7 +220,7 @@ import "../styles/base.css";
 
     .cta-button.is-secondary:hover {
       background-color: var(--accent-color, blue);
-      color: white;
+      color: var(--color-anti-text);
     }
   </style>
 </Layout>

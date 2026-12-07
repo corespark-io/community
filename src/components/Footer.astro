@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import { Icon } from "astro-icon/components";
 import { SOCIAL_LINKS, BASE_URL } from "../consts";
 const today = new Date();
@@ -10,22 +9,19 @@ const today = new Date();
     <div class="footer-content">
       <!-- Logo and tagline -->
       <div class="footer-brand">
-        <Image
-          class="logo-light"
-          src="/logo_w_text.webp"
-          alt="Corespark Community logo"
-          width="200"
-          height="61"
-          loading="lazy"
-        />
-        <Image
-          class="logo-dark"
-          src="/logo_w_text_white.webp"
-          alt="Corespark Community logo"
-          width="200"
-          height="61"
-          loading="lazy"
-        />
+        <picture>
+          <source
+            srcset="/logo_w_text_white.webp"
+            media="(prefers-color-scheme: dark)"
+          />
+          <img
+            src="/logo_w_text.webp"
+            alt="Corespark Community"
+            width="200"
+            height="61"
+            loading="lazy"
+          />
+        </picture>
         <p class="tagline">
           Providing community resources for our community in Northwest North
           Carolina and Southwest Virginia through accessible technology.
@@ -45,24 +41,23 @@ const today = new Date();
       <!-- Site links -->
       <div class="footer-links">
         <h2>Site Links</h2>
+        <h3>General</h3>
         <ul>
-          <!-- General -->
-          <h3>General</h3>
           <li>
             <a href="/contribute" class="scroll-to-top">Contribute</a>
           </li>
           <li>
             <a href="/install-app" class="scroll-to-top">Install the App</a>
           </li>
-          <!-- Member Services -->
-          <h3>Member Services</h3>
+        </ul>
+        <h3>Member Services</h3>
+        <ul>
           <li>
-            <a href="/members/verify" class="scroll-to-top">
-              Verify a member
-            </a>
+            <a href="/members/verify" class="scroll-to-top">Verify a member</a>
           </li>
-          <!-- Legal -->
-          <h3>Legal</h3>
+        </ul>
+        <h3>Legal</h3>
+        <ul>
           <li>
             <a href="/privacy-policy" class="scroll-to-top">Privacy Policy</a>
           </li>
@@ -134,24 +129,6 @@ const today = new Date();
           </a>
         </div>
       </div>
-      <a
-        href="https://www.simpleanalytics.com/?referral=ruwef"
-        referrerpolicy="origin"
-        target="_blank"
-        aria-label="Simple Analytics Website"
-        ><picture
-          ><source
-            srcset="https://simpleanalyticsbadges.com/community.corespark.io?mode=dark"
-            media="(prefers-color-scheme: dark)"
-          /><img
-            src="https://simpleanalyticsbadges.com/community.corespark.io?mode=light"
-            loading="lazy"
-            referrerpolicy="no-referrer"
-            crossorigin="anonymous"
-            alt="Simple Analytics Badge"
-          /></picture
-        ></a
-      >
     </div>
 
     <!-- Bottom bar with copyright -->
@@ -213,31 +190,9 @@ const today = new Date();
     margin: 0 auto;
   }
 
-  /* Dark Mode Logo Toggle */
-  .logo-dark {
-    display: none;
-  }
-  .logo-light {
-    display: block;
-  }
-  @media (prefers-color-scheme: dark) {
-    :global(html:not(.theme-light)) .logo-dark {
-      display: block;
-    }
-    :global(html:not(.theme-light)) .logo-light {
-      display: none;
-    }
-  }
-  :global(html.theme-dark) .logo-dark {
-    display: block;
-  }
-  :global(html.theme-dark) .logo-light {
-    display: none;
-  }
-
   .tagline {
     font-size: 0.9rem;
-    opacity: 0.8;
+    color: var(--color-text-soft);
     margin-top: 1rem;
     line-height: 1.5;
   }
@@ -267,10 +222,29 @@ const today = new Date();
     margin-bottom: 1rem;
   }
 
-  .footer-links a {
+  .footer-links h3 {
+    font-size: 1rem;
+    margin: 1.25rem 0 0.5rem;
+    color: var(--color-heading);
+  }
+
+  .footer-links li,
+  .footer-services li {
+    margin-bottom: 0;
+  }
+
+  .footer-links a,
+  .footer-services a {
+    display: inline-block;
+    padding: 0.6rem 0;
+    min-height: 44px;
     text-decoration: none;
     color: var(--color-text);
-    transition: color 0.3s;
+  }
+
+  .footer-links a:hover,
+  .footer-services a:hover {
+    text-decoration: underline;
   }
 
   .footer-links a:hover {
@@ -281,18 +255,20 @@ const today = new Date();
   .footer-social .social-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.5rem;
+    gap: 0.5rem;
     align-items: center;
   }
   .footer-social .social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     color: var(--color-text);
     font-size: 1.5rem;
-    transition: all 0.3s ease;
   }
   .footer-social .social-links a:hover {
     color: var(--accent);
-    background: transparent;
-    transform: translateY(-3px);
   }
 
   .contact-item {
@@ -311,8 +287,8 @@ const today = new Date();
 
   .contact-link {
     color: var(--color-text);
-    text-decoration: none;
-    transition: color 0.3s ease;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
   }
 
   .contact-link:hover {
@@ -333,7 +309,7 @@ const today = new Date();
   .copyright {
     margin: 0;
     font-size: 0.85rem;
-    opacity: 0.8;
+    color: var(--color-text-soft);
   }
 
   .local-badges {

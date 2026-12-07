@@ -28,3 +28,4 @@ pnpm-debug.log*
 *.pdf
 /test-results
 .superpowers/
+docs/superpowers/dist-test

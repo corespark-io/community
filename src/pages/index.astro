@@ -4,8 +4,11 @@ import "../styles/base.css";
 
 ---
 
-<Layout title="Welcome">
-  <main>
+<Layout
+  title="Welcome"
+  description="Free community resources for Northwest North Carolina and Southwest Virginia, including food pantries and more. No sign-ups, no fees."
+>
+  <div>
     <section class="hero-section">
       <div class="hero-content">
         <h1 class="gradient-text">Welcome to the Corespark Community Center</h1>
@@ -131,7 +134,7 @@ import "../styles/base.css";
         display: inline-block;
         padding: 0.75rem 1.5rem;
         background-color: var(--accent-color, blue);
-        color: white;
+        color: var(--color-anti-text);
         text-decoration: none;
         font-weight: 600;
         border-radius: 8px;
@@ -221,5 +224,5 @@ import "../styles/base.css";
         text-decoration: underline;
       }
     </style>
-  </main>
+  </div>
 </Layout>
