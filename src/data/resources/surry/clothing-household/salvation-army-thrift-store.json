@@ -1,0 +1,14 @@
+{
+  "name": "Salvation Army Thrift Store",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "220 Frederick St., Mount Airy, NC 27030",
+  "phone": "336-786-9253",
+  "hours": "Monday-Friday 9:00 AM-4:00 PM",
+  "description": "Furniture, clothing, small appliances and other items at low cost.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

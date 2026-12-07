@@ -1,0 +1,74 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+
+const guides = (await getCollection("guides")).sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+
+<Layout
+  title="Guides"
+  description="Plain-language guides on naloxone, overdose response, the Good Samaritan law, supporting a loved one, and staying healthy."
+>
+  <div class="container guides-index">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Guides</li>
+      </ol>
+    </nav>
+    <h1>Guides</h1>
+    <p class="lead">Clear, practical information you can use today. Each guide lists its sources.</p>
+    <ul class="list">
+      {
+        guides.map((g) => (
+          <li class="card">
+            <h2>
+              <a href={`/guides/${g.id}/`}>{g.data.title}</a>
+            </h2>
+            <p>{g.data.description}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</Layout>
+
+<style>
+  .guides-index {
+    padding-top: 1.5rem;
+    padding-bottom: 4rem;
+  }
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+  .breadcrumb li + li::before {
+    content: "/";
+    margin-right: 0.5rem;
+    color: var(--color-text-soft);
+  }
+  .lead {
+    font-size: 1.15rem;
+    max-width: 65ch;
+  }
+  .list {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+  }
+  .list h2 {
+    font-size: 1.2rem;
+  }
+  .list p {
+    margin: 0;
+    color: var(--color-text-soft);
+  }
+</style>

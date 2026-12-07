@@ -1,0 +1,14 @@
+{
+  "name": "Serenity Counseling and Consulting Services",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY",
+    "NC_YADKIN"
+  ],
+  "address": "129 W. Main St. 2nd Floor, Pilot Mountain, NC (also 110 W. Elm St., Yadkinville, NC)",
+  "phone": "336-710-1321",
+  "description": "Services: Mental Health and Substance Use Counseling.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

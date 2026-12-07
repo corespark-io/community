@@ -1,0 +1,18 @@
+{
+  "name": "Catawba Medical Center",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "810 Fair Grove Church Rd., Hickory, NC 28602",
+  "phone": "(828) 326-3000",
+  "description": "Higher level of care detox facility; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "Depends on participant needs",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

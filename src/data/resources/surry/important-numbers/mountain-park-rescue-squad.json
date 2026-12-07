@@ -1,0 +1,13 @@
+{
+  "name": "Mountain Park Rescue Squad",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1137 Zephyr Mountain Park Rd., State Road, NC",
+  "phone": "336-874-7911",
+  "description": "Rescue, medical calls and support. In an emergency, call 911.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

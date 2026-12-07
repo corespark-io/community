@@ -34,6 +34,8 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
+    # Lets this job read variables configured on the github-pages environment.
+    environment: github-pages
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -69,6 +71,8 @@ jobs:
         run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
         working-directory: ${{ env.BUILD_PATH }}
       - name: Build with Astro
+        env:
+          PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
         run: |
           ${{ steps.detect-package-manager.outputs.runner }} astro build \
             --site "${{ steps.pages.outputs.origin }}" \

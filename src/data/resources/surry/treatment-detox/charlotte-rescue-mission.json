@@ -1,0 +1,17 @@
+{
+  "name": "Charlotte Rescue Mission",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "907 W. 1st St., Charlotte, NC 28202",
+  "phone": "(704) 333-4673",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men"
+  ],
+  "programLength": "120 days + 2 years transitional housing",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Yokefellow Co-Operative (utility help)",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "461 North South St., Mount Airy, NC 27030",
+  "phone": "336-789-5838",
+  "hours": "Wednesdays beginning at 9:00 AM",
+  "description": "Helps low-income individuals and families in Surry County pay power bills. Up to $100 per application, limited to twelve households per week.",
+  "eligibilityNotes": "Bring the power bill, a photo ID and a Social Security card.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Surry County Health and Nutrition Center Bridge Program",
+  "category": "bridge-programs",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8270",
+  "description": "This bridge program was created for individuals who are waiting to see a primary care doctor to receive a prescription for Suboxone. Reach out to the Surry County Office of Substance Abuse Recovery to get involved.",
+  "eligibilityNotes": "To be eligible, the individual must start with the Mobile Integrated Health Program.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

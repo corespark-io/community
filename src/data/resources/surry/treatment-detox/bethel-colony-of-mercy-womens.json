@@ -1,0 +1,19 @@
+{
+  "name": "Bethel Colony of Mercy (Women's)",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1181 Camp Carolwood Rd., Lenoir, NC 28645",
+  "phone": "(828) 754-3781",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women"
+  ],
+  "programLength": "65 days",
+  "eligibilityNotes": "Fee may be waived",
+  "cost": "$350 fee",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

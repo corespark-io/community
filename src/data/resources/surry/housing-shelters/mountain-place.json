@@ -1,0 +1,13 @@
+{
+  "name": "Mountain Place",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "501 Mountain Place Ln., Mount Airy, NC 27030",
+  "phone": "336-709-2226",
+  "description": "One-bedroom apartments for seniors and the elderly who meet low-income guidelines.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

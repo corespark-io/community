@@ -1,0 +1,159 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { toTelHref } from "../../utils/phone.ts";
+import SourceLine from "./SourceLine.astro";
+
+interface Props {
+  entry: CollectionEntry<"resources">;
+  headingLevel?: "h2" | "h3";
+}
+const { entry, headingLevel = "h3" } = Astro.props;
+const d = entry.data;
+const Heading = headingLevel;
+const tel = toTelHref(d.phone);
+const slug = entry.id.split("/").pop();
+const mapsHref = d.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.address)}` : null;
+---
+
+<article class="card resource-card" id={entry.id.split("/").pop()}>
+  <Heading>{d.name}</Heading>
+  <p class="description">{d.description}</p>
+  <dl>
+    {
+      d.address && (
+        <>
+          <dt>Address</dt>
+          <dd>
+            {d.address}
+            {mapsHref && (
+              <>
+                {" "}
+                <a
+                  href={mapsHref}
+                  rel="noopener"
+                  target="_blank"
+                  data-umami-event="map"
+                  data-umami-event-category={d.category}
+                  data-umami-event-listing={slug}
+                >
+                  View on map<span class="visually-hidden"> for {d.name} (opens in a new tab)</span>
+                </a>
+              </>
+            )}
+          </dd>
+        </>
+      )
+    }
+    {
+      d.phone && (
+        <>
+          <dt>Phone</dt>
+          <dd>{tel ? <a href={tel} data-umami-event="call" data-umami-event-category={d.category} data-umami-event-listing={slug}>{d.phone}</a> : d.phone}</dd>
+        </>
+      )
+    }
+    {
+      d.email && (
+        <>
+          <dt>Email</dt>
+          <dd>
+            <a href={`mailto:${d.email}`} data-umami-event="email" data-umami-event-category={d.category} data-umami-event-listing={slug}>{d.email}</a>
+          </dd>
+        </>
+      )
+    }
+    {
+      d.website && (
+        <>
+          <dt>Website</dt>
+          <dd>
+            <a
+              href={d.website}
+              rel="noopener"
+              target="_blank"
+              data-umami-event="website"
+              data-umami-event-category={d.category}
+              data-umami-event-listing={slug}
+            >
+              Visit {d.name} website<span class="visually-hidden"> (opens in a new tab)</span>
+            </a>
+          </dd>
+        </>
+      )
+    }
+    {
+      d.hours && (
+        <>
+          <dt>Hours</dt>
+          <dd>{d.hours}</dd>
+        </>
+      )
+    }
+    {
+      d.cost && (
+        <>
+          <dt>Cost</dt>
+          <dd>{d.cost}</dd>
+        </>
+      )
+    }
+    {
+      d.programLength && (
+        <>
+          <dt>Program length</dt>
+          <dd>{d.programLength}</dd>
+        </>
+      )
+    }
+    {
+      d.populations?.length ? (
+        <>
+          <dt>Who it serves</dt>
+          <dd>{d.populations.join(", ")}</dd>
+        </>
+      ) : null
+    }
+    {
+      d.eligibilityNotes && (
+        <>
+          <dt>Eligibility</dt>
+          <dd>{d.eligibilityNotes}</dd>
+        </>
+      )
+    }
+  </dl>
+  <SourceLine source={d.source} />
+</article>
+
+<style>
+  .resource-card h2,
+  .resource-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+    line-height: 1.25;
+  }
+  .description {
+    margin-bottom: 0.75rem;
+  }
+  dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.35rem 1rem;
+    margin: 0;
+  }
+  dt {
+    font-weight: 600;
+  }
+  dd {
+    margin: 0;
+  }
+  @media (max-width: 480px) {
+    dl {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    dd {
+      margin-bottom: 0.5rem;
+    }
+  }
+</style>

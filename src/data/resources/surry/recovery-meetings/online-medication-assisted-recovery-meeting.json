@@ -1,0 +1,12 @@
+{
+  "name": "Online Medication Assisted Recovery Meeting",
+  "category": "recovery-meetings",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "hours": "Sunday 7:00 PM; Monday 7:00 PM; Tuesday 6:00 PM; Wednesday 6:00 PM; Thursday 6:00 PM; Friday 6:00 PM; Saturday 12:00 PM",
+  "description": "Online Medication Assisted Recovery (MA) meeting. Zoom Meeting ID 938 0243 3497, password 448863.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Habitat Restore (Jonesville)",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY",
+    "NC_YADKIN"
+  ],
+  "address": "225 Bridge St., Jonesville, NC 28621",
+  "phone": "336-526-4663",
+  "hours": "Wednesday-Friday 9:30 AM-5:30 PM; Saturday 9:30 AM-2:00 PM",
+  "description": "Furniture, small and large appliances, dishes and other items at low cost.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

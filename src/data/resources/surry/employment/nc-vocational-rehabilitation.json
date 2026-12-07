@@ -1,0 +1,13 @@
+{
+  "name": "NC Vocational Rehabilitation",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "784 West Lebanon St., Mount Airy, NC 27030",
+  "phone": "336-789-5039",
+  "description": "Counseling, training, education, medical transportation and other support for people with physical or mental disabilities as they become job ready or reach their independence goals.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

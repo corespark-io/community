@@ -1,0 +1,18 @@
+{
+  "name": "TROSA Triad",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1931 Union Cross Rd., Winston-Salem, NC 27107",
+  "phone": "(919) 419-1059",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "1 year + 1 year transitional housing",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,32 @@
+# Blue Ridge Help
+
+> Free, no-sign-up directory of community resources for people in Northwest North Carolina and Southwest Virginia, sponsored by Corespark. Listings cover treatment and recovery, housing, utilities, prescriptions, jobs, free meals, food pantries and key phone numbers.
+
+If someone is in danger, call 911. For emotional crisis or a substance use crisis, call or text 988.
+
+## Main pages
+
+- [Community resources](https://blueridgehelp.org/resources/): all resource categories
+- [Food pantry map](https://blueridgehelp.org/food-pantries/): food pantries with hours, services and eligibility
+- [Guides](https://blueridgehelp.org/guides/): plain-language guides on naloxone, overdose response, the Good Samaritan law, supporting a loved one, hepatitis C and HIV
+- [Sources and credits](https://blueridgehelp.org/about/sources/): where the information comes from
+
+## Resource categories
+
+- [Treatment and detox](https://blueridgehelp.org/resources/treatment-detox/)
+- [Bridge programs](https://blueridgehelp.org/resources/bridge-programs/)
+- [Recovery meetings](https://blueridgehelp.org/resources/recovery-meetings/)
+- [Naloxone (Narcan)](https://blueridgehelp.org/resources/naloxone/)
+- [Utilities and energy assistance](https://blueridgehelp.org/resources/utilities-energy/)
+- [Weatherization and home repair](https://blueridgehelp.org/resources/weatherization-repair/)
+- [Prescription assistance](https://blueridgehelp.org/resources/prescription-assistance/)
+- [Housing and shelters](https://blueridgehelp.org/resources/housing-shelters/)
+- [Clothing and household items](https://blueridgehelp.org/resources/clothing-household/)
+- [Employment](https://blueridgehelp.org/resources/employment/)
+- [Free meals](https://blueridgehelp.org/resources/free-meals/)
+- [Family, youth and community programs](https://blueridgehelp.org/resources/community-programs/)
+- [Important phone numbers](https://blueridgehelp.org/resources/important-numbers/)
+
+## Data provenance
+
+Most listings come from the community resource packet of the Surry County Office of Substance Abuse Recovery (updated November 2023), compiled by Blue Ridge Help. Hours, locations and eligibility can change; always confirm with the organization. Corrections: community@corespark.io.

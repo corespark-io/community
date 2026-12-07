@@ -1,0 +1,13 @@
+{
+  "name": "The Ark/ECHO Ministry",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "130 Hill St., Elkin, NC 28621",
+  "phone": "336-527-1637",
+  "description": "Homeless shelter for single women and families, with a mission to model a healthy family lifestyle that promotes personal responsibility, cooperation among guests and respect for self and others.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

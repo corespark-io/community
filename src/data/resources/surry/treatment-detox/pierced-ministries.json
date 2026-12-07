@@ -1,0 +1,18 @@
+{
+  "name": "Pierced Ministries",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "10106 S Main St., Archdale, NC 27263",
+  "phone": "(336) 307-3899",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "9 months",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

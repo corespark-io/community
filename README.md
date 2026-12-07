@@ -1,12 +1,12 @@
-# **📍 Corespark Community Center**
+# **📍 Blue Ridge Help**
 
 <img
    src="./public/logo_w_text.webp"
-   alt="Corespark Logo"
+   alt="Blue Ridge Help logo"
    width="400"
 />
 
-Welcome to the official repository for the **Corespark Community Center**. This project is a free, open-source virtual hub built to connect our neighbors in **Northwest North Carolina** and **Southwest Virginia** with vital community resources.
+Welcome to the official repository for the **Blue Ridge Help**, sponsored by [Corespark](https://corespark.io). This project is a free, open-source virtual hub built to connect our neighbors in **Northwest North Carolina** and **Southwest Virginia** with vital community resources.
 
 Our mission is to use accessible technology to provide these resources to everyone. This project is, and will always be, **100% free**.
 
@@ -60,13 +60,14 @@ The project is a standard [Astro](https://astro.build/) application. As we add m
 │   │   │   └── Search.astro  
 │   │   └── ...  
 │   ├── data/  
-│   │   └── pantries/       # Data for the Food Pantry Locator  
-│   │       ├── nc/         # Organized by /state/county  
-│   │       └── va/  
+│   │   ├── pantries/       # Data for the Food Pantry Locator  
+│   │   │   ├── nc/         # Organized by /state/county  
+│   │   │   └── va/  
+│   │   └── resources/      # Resource listings, by county/category  
 │   ├── layouts/  
 │   │   └── Layout.astro    # Main site layout  
 │   └── pages/  
-│       ├── index.astro     # Homepage (Community Center)  
+│       ├── index.astro     # Homepage  
 │       ├── food-pantries.astro # The Food Pantry Locator page  
 │       └── ...             # New resource pages will go here  
 │  
@@ -74,6 +75,52 @@ The project is a standard [Astro](https://astro.build/) application. As we add m
 ├── astro.config.mjs        # Astro configuration  
 └── package.json            # Project dependencies
 ```
+
+## **Resource Directory**
+
+Resource listings (treatment, housing, utilities, prescriptions, jobs, free meals and more) live in `src/data/resources/<county>/<category>/<name>.json`. Each file is one listing and is validated at build time by `src/content/resourceSchema.ts`. Categories are defined in `RESOURCE_CATEGORIES` in `src/consts.ts`.
+
+### **Adding a listing**
+
+1. Create a file such as `src/data/resources/surry/housing-shelters/example-house.json`.
+2. Fill it in using the fields below. Leave out anything you cannot confirm. Do not guess phone numbers or coordinates.
+3. Run `npm test`. It checks the schema, phone numbers, and every built page.
+
+```json
+{
+  "name": "Example House",
+  "category": "housing-shelters",
+  "counties": ["NC_SURRY"],
+  "address": "1 Main St., Mount Airy, NC 27030",
+  "phone": "336-555-0100",
+  "website": "https://example.org",
+  "hours": "Monday-Friday 9:00 AM-5:00 PM",
+  "description": "What this organization offers, in plain language.",
+  "eligibilityNotes": "Who can use it and what to bring.",
+  "source": { "name": "Where this information came from", "url": "https://example.org" }
+}
+```
+
+| Field | Required | Notes |
+| --- | --- | --- |
+| `name` | yes | |
+| `category` | yes | A slug from `RESOURCE_CATEGORIES` |
+| `counties` | yes | One or more keys from `SERVICE_AREAS` (e.g. `NC_SURRY`) |
+| `description` | yes | Plain language, one or two sentences |
+| `source` | yes | `{ name, url? }`; credit where the listing came from |
+| `address`, `phone`, `website`, `email`, `hours` | no | `website` must be a full `https://` URL; a phone number with a single dialable number becomes a tap-to-call link |
+| `latitude`, `longitude` | no | Only if you are certain |
+| `eligibilityNotes`, `populations`, `programLength`, `cost` | no | |
+
+### **Guides**
+
+Guides are MDX files in `src/content/guides/`. Each needs a `title`, a `description` under 160 characters, an `updated` date, at least one `https` entry in `sources`, and optional `related` resource category slugs. Write in plain language and cite primary sources.
+
+### **Testing and checks**
+
+* `npm test` runs the unit and build tests (schema, links, SEO, spacing, brand tokens).
+* `npm run a11y` builds the site and runs axe (WCAG 2.2 AA) on every page in light and dark mode at 320px and 1280px. It must report zero violations.
+* Set `PUBLIC_UMAMI_WEBSITE_ID` (see `.env.example`) at build time to enable analytics. Without it no analytics script is included.
 
 ## **Featured Project: Food Pantry Locator**
 
@@ -128,7 +175,7 @@ Our first major resource is the Food Pantry Locator. To make contributing data a
 
 ## **Community Membership**
 
-The Corespark community offers free memberships to individuals and organizations who wish to participate in and contribute to our shared resources. This can be in the form of listing your organization (such as a food pantry) or signing up as a volunteer. Memberships help us maintain accurate records and ensure we have a method of verification.
+The Blue Ridge Help community offers free memberships to individuals and organizations who wish to participate in and contribute to our shared resources. This can be in the form of listing your organization (such as a food pantry) or signing up as a volunteer. Memberships help us maintain accurate records and ensure we have a method of verification.
 
 ### Obtaining Membership
 
@@ -146,13 +193,13 @@ The membership does not require anything from you beyond:
 
 ### Verification
 
-In the Corespark Community, we want to ensure that trustworthiness and reliability are upheld for all members. Therefore, we have a simple verification process in place to maintain the integrity of our community.
+In the Blue Ridge Help, we want to ensure that trustworthiness and reliability are upheld for all members. Therefore, we have a simple verification process in place to maintain the integrity of our community.
 
-Anybody has the ability to verify the membership status of an organization or individual by using our [Community Member Verification Tool](https://community.corespark.io/members/verify). This tool allows you to enter a member ID and see the current status of that member. 
+Anybody has the ability to verify the membership status of an organization or individual by using our [Community Member Verification Tool](https://blueridgehelp.org/members/verify). This tool allows you to enter a member ID and see the current status of that member. 
 
 ### Membership Expiration
 
-To keep our community active and engaged, memberships have an expiration date. Members will receive notifications as their expiration date approaches, prompting them to renew their membership. Expiration of membership can be found via the [Community Member Verification Tool](https://community.corespark.io/members/verify).
+To keep our community active and engaged, memberships have an expiration date. Members will receive notifications as their expiration date approaches, prompting them to renew their membership. Expiration of membership can be found via the [Community Member Verification Tool](https://blueridgehelp.org/members/verify).
 
 ### Reporting Members
 
@@ -186,9 +233,9 @@ Any member is able to appeal a report against them. To do so, please email [comm
 * Subject: `Appeal of Member Report - [Your Member Name or ID] - [Report ID]`
 * Body:
   ```
-  Dear Corespark Community Team,
+  Dear Blue Ridge Help Team,
   
-  I am writing to formally appeal the report filed against my membership in the Corespark Community. Below are the details of my membership and the report in question:
+  I am writing to formally appeal the report filed against my membership in the Blue Ridge Help. Below are the details of my membership and the report in question:
   
   - Member Name: [Your Member Name]
   - Member ID: [Your Member ID]

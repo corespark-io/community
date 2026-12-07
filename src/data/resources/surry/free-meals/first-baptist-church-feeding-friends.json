@@ -1,0 +1,12 @@
+{
+  "name": "First Baptist Church Feeding Friends",
+  "category": "free-meals",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "hours": "Thursdays 5:30-6:30 PM",
+  "description": "Drive-through meal pickup.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

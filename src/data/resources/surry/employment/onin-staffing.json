@@ -1,0 +1,14 @@
+{
+  "name": "Onin Staffing",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1249 North South St., Mount Airy, NC 27030",
+  "phone": "336-391-1594",
+  "hours": "Monday-Friday 8:00 AM-5:00 PM",
+  "description": "Job placement help.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "YVEDDI Weatherization and Home Repair",
+  "category": "weatherization-repair",
+  "counties": [
+    "NC_SURRY",
+    "NC_STOKES",
+    "NC_YADKIN"
+  ],
+  "address": "3800 River Road, Boonville, NC 27011",
+  "phone": "336-367-3535",
+  "website": "https://www.yveddi.com",
+  "description": "Home repair and weatherization for elderly, disabled and low-income people in Davie, Stokes, Surry and Yadkin counties. May include weather stripping, air leak reduction, attic, floor, wall and pipe insulation, blower door testing, water heater insulation, water conservation measures, heating and air repair or replacement, carbon monoxide tests and tune-ups. The YVEDDI district office is at 533 N.C. Ave., Boonville, NC 27011, 336-367-7251.",
+  "eligibilityNotes": "Currently based on 150% of the poverty level.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

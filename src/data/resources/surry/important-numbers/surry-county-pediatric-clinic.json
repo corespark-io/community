@@ -1,0 +1,12 @@
+{
+  "name": "Surry County Pediatric Clinic",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8439",
+  "description": "Local phone number for Surry County Pediatric Clinic.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Goodwill (Mount Airy)",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1986 Rockford St., Mount Airy, NC 27030",
+  "phone": "336-786-4350",
+  "hours": "Monday-Saturday 10:00 AM-8:00 PM; Sunday 1:00-6:00 PM",
+  "description": "Clothing, small appliances, dishes, some furniture and other items at low cost.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

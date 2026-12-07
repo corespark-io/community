@@ -1,0 +1,19 @@
+---
+interface Props {
+  source: { name: string; url?: string };
+}
+const { source } = Astro.props;
+---
+
+<p class="source-line">
+  Source:{" "}
+  {source.url ? <a href={source.url} rel="noopener">{source.name}</a> : source.name}
+</p>
+
+<style>
+  .source-line {
+    margin: 0.75rem 0 0;
+    font-size: 0.875rem;
+    color: var(--color-text-soft);
+  }
+</style>

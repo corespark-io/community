@@ -1,0 +1,13 @@
+{
+  "name": "Walgreens",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "101 E. Atkins St., Dobson, NC",
+  "phone": "336-386-4168",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

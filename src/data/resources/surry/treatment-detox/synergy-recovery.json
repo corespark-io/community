@@ -1,0 +1,19 @@
+{
+  "name": "Synergy Recovery",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "118 Peace Street, North Wilkesboro, NC 28659",
+  "phone": "(336) 667-7191",
+  "description": "Detox facility; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "5-7 days",
+  "eligibilityNotes": "Must have Surry Medicaid",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

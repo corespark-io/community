@@ -1,0 +1,13 @@
+{
+  "name": "Village Green, Camden, and River Hill Apartments",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "830 Willow St., Mount Airy, NC 27030",
+  "phone": "336-789-6714",
+  "description": "Apartments for rent to low-income individuals and families.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Walgreens",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1209 North Bridge St., Elkin, NC",
+  "phone": "336-526-0011",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

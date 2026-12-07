@@ -1,0 +1,17 @@
+{
+  "name": "Solus Christus",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "PO Box 416, East Bend, NC 27018",
+  "phone": "(336) 813-3007",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women"
+  ],
+  "programLength": "Until placement can be made, average 2-5 weeks",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

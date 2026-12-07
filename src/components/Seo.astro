@@ -1,0 +1,42 @@
+---
+import { pwaConfig } from "../pwa-config";
+import { buildTitle, absoluteUrl, jsonLdScript } from "../utils/seo.ts";
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  imageAlt?: string;
+  noindex?: boolean;
+  type?: string;
+  jsonLd?: object[];
+}
+
+const { title, description, image = "/logo-og.png", imageAlt = pwaConfig.name, noindex = false, type = "website", jsonLd = [] } = Astro.props;
+const pageTitle = buildTitle(title);
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const imageUrl = absoluteUrl(image);
+---
+
+<title>{pageTitle}</title>
+<link rel="canonical" href={canonical} />
+<meta name="description" content={description} />
+<meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
+<meta name="theme-color" content={pwaConfig.themeColor} />
+
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content={pwaConfig.name} />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={imageUrl} />
+<meta property="og:image:alt" content={imageAlt} />
+<meta property="og:url" content={canonical} />
+<meta property="og:locale" content="en_US" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />
+
+<link rel="sitemap" href="/sitemap-index.xml" />
+{jsonLd.map((ld) => <script type="application/ld+json" set:html={jsonLdScript(ld)} />)}

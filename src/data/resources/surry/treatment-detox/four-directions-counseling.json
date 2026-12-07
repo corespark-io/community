@@ -1,0 +1,13 @@
+{
+  "name": "Four Directions Counseling",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "107 Independence Blvd. Suite 200, Mount Airy, NC",
+  "phone": "336-786-5855",
+  "description": "Services: Holistic Counseling for substance and behavioral addictions.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

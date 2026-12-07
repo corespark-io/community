@@ -1,0 +1,13 @@
+{
+  "name": "Elkin Rescue Squad",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "940 North Bridge St., Elkin, NC",
+  "phone": "336-835-4101",
+  "description": "Rescue, medical calls and support. In an emergency, call 911.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

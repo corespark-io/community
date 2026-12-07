@@ -1,0 +1,13 @@
+{
+  "name": "Walgreens",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "722 W. Independence Blvd., Mount Airy, NC",
+  "phone": "336-789-9006",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

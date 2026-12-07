@@ -1,0 +1,13 @@
+{
+  "name": "New Hope, LLC (Men's house)",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "145 North Gilmer St., Mount Airy, NC 27030",
+  "phone": "828-417-2479",
+  "description": "Sober living transitional housing for men in Surry County. Call the number listed for entry into the men's house.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

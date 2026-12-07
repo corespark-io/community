@@ -1,19 +1,33 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import { Icon } from "astro-icon/components";
+import { RESOURCE_CATEGORIES } from "../consts";
+import { organizationJsonLd, websiteJsonLd } from "../utils/seo.ts";
 import "../styles/base.css";
 
 ---
 
-<Layout title="Welcome">
-  <main>
+<Layout
+  jsonLd={[organizationJsonLd(), websiteJsonLd()]}
+  title="Welcome"
+  description="Free resources in Northwest NC and Southwest VA: food, treatment and recovery, housing, utilities, prescriptions and more. No sign-ups, no fees."
+>
+  <div>
+    <aside class="crisis-strip" aria-label="Crisis help">
+      <p>
+        In crisis or need help right now? Call or text <a href="tel:988" data-umami-event="crisis-call" data-umami-event-number="988">988</a>. For an emergency or overdose, call
+        <a href="tel:911" data-umami-event="crisis-call" data-umami-event-number="911">911</a>.
+      </p>
+    </aside>
     <section class="hero-section">
       <div class="hero-content">
-        <h1 class="gradient-text">Welcome to the Corespark Community Center</h1>
+        <h1 class="gradient-text">Welcome to Blue Ridge Help</h1>
         <p class="subtitle">
-          Your central hub for free, accessible resources in Northwest North
-          Carolina and Southwest Virginia.
+          Your central hub for free, accessible help in Northwest North Carolina
+          and Southwest Virginia: food, treatment and recovery, housing,
+          utilities, prescriptions, jobs and more. Always 100% free.
         </p>
-        <a href="#resources" class="cta-button">See All Resources</a>
+        <a href="/resources/" class="cta-button">Browse All Resources</a>
       </div>
     </section>
 
@@ -38,36 +52,49 @@ import "../styles/base.css";
 
     <section class="page-section" id="resources">
       <h2>Find What <span class="gradient-text">You Need</span></h2>
-      <div class="resource-grid">
-        <a href="/food-pantries" class="resource-card">
-          <div class="card-content">
-            <h3>Food Pantry Locator</h3>
-            <p>
-              Find locations, hours, services, and eligibility for food pantries
-              near you.
-            </p>
-          </div>
-          <span class="card-link">View the Map &rarr;</span>
-        </a>
-
-        <div class="resource-card">
-          <div class="card-content">
-            <h3>More Resources Coming Soon</h3>
-            <p>
-              We're always working to add more free services, like housing
-              support, job boards, and more.
-            </p>
-            <br />
-            <p>
-              Have an idea that could help our community? We'd love to hear from
-              you! Please email us at
-              <a class="card-link" href="mailto:community@corespark.io"
-                >community@corespark.io
+      <ul class="resource-grid">
+        <li>
+          <a href="/food-pantries/" class="resource-card">
+            <div class="card-content">
+              <Icon name="mdi:food-apple-outline" class="card-icon" aria-hidden="true" />
+              <h3>Food Pantry Locator</h3>
+              <p>
+                Find locations, hours, services, and eligibility for food pantries
+                near you.
+              </p>
+            </div>
+            <span class="card-link">View the Map &rarr;</span>
+          </a>
+        </li>
+        {
+          Object.entries(RESOURCE_CATEGORIES).map(([slug, c]) => (
+            <li>
+              <a href={`/resources/${slug}/`} class="resource-card">
+                <div class="card-content">
+                  <Icon name={c.icon} class="card-icon" aria-hidden="true" />
+                  <h3>{c.title}</h3>
+                  <p>{c.blurb}</p>
+                </div>
+                <span class="card-link">Explore &rarr;</span>
               </a>
-            </p>
-          </div>
-        </div>
-      </div>
+            </li>
+          ))
+        }
+        <li>
+          <a href="/guides/" class="resource-card">
+            <div class="card-content">
+              <Icon name="mdi:book-open-variant-outline" class="card-icon" aria-hidden="true" />
+              <h3>Guides</h3>
+              <p>Plain-language help on naloxone, overdose response, your rights and staying healthy.</p>
+            </div>
+            <span class="card-link">Read the guides &rarr;</span>
+          </a>
+        </li>
+      </ul>
+      <p class="more-ideas">
+        Have an idea that could help our community? Email us at
+        <a href="mailto:community@corespark.io">community@corespark.io</a>.
+      </p>
     </section>
 
     <section class="page-section" id="contribute">
@@ -77,27 +104,9 @@ import "../styles/base.css";
         like to help us expand our reach and add more free services, please
         consider contributing!
       </p>
-      <a href="/contribute" class="cta-button is-secondary">
+      <a href="/contribute/" class="cta-button is-secondary">
         Learn How to Contribute
       </a>
-
-      <section class="page-section" id="about">
-        <h2>A <span class="gradient-text">Corespark</span> Initiative</h2>
-        <p>
-          Corespark is a technology partner dedicated to supporting our
-          neighbors. We believe in using our skills to strengthen our community,
-          and this virtual center is just one way we're giving back to the
-          regions we call home.
-        </p>
-        <a
-          href="https://corespark.io"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="cta-button is-secondary"
-        >
-          Learn more about Corespark
-        </a>
-      </section>
     </section>
 
     <style>
@@ -131,7 +140,7 @@ import "../styles/base.css";
         display: inline-block;
         padding: 0.75rem 1.5rem;
         background-color: var(--accent-color, blue);
-        color: white;
+        color: var(--color-anti-text);
         text-decoration: none;
         font-weight: 600;
         border-radius: 8px;
@@ -143,8 +152,8 @@ import "../styles/base.css";
       .cta-button:hover {
         transform: translateY(2px);
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        background: var(--primary-gradient);
-        color: var(--text-color) !important;
+        background: var(--accent-color);
+        color: var(--color-anti-text) !important;
         border: none !important;
       }
 
@@ -169,12 +178,17 @@ import "../styles/base.css";
 
       /* Resource Card Grid */
       .resource-grid {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        text-align: left;
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         gap: 1.5rem;
       }
 
       .resource-card {
+        height: 100%;
         display: flex;
         flex-direction: column;
         justify-content: space-between;
@@ -213,6 +227,29 @@ import "../styles/base.css";
         margin-bottom: 1rem;
       }
 
+      .crisis-strip {
+        margin: 1rem auto 0;
+        padding: 0.75rem 1rem;
+        max-width: 900px;
+        border: 2px solid var(--alert-color);
+        border-radius: 12px;
+        background: var(--alert-color-soft);
+        text-align: center;
+      }
+
+      .crisis-strip p {
+        margin: 0;
+      }
+
+      .crisis-strip a {
+        color: inherit;
+        font-weight: 700;
+      }
+
+      .more-ideas {
+        margin-top: 2rem;
+      }
+
       .card-link {
         font-weight: 600;
         color: var(--accent-color, blue);
@@ -221,5 +258,5 @@ import "../styles/base.css";
         text-decoration: underline;
       }
     </style>
-  </main>
+  </div>
 </Layout>

@@ -1,0 +1,13 @@
+{
+  "name": "City Utility Donation Fund",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "Salvation Army, 651 S. South St., Mount Airy, NC",
+  "phone": "336-786-4075",
+  "description": "Help with utility bills.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

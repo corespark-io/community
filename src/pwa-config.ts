@@ -1,8 +1,8 @@
 export const pwaConfig = {
-  name: "The Corespark Community Center for NW NC & SW VA",
-  shortName: "Community Center",
-  themeColor: "#00a1ff",
-  backgroundColor: "#fcfafa",
+  name: "Blue Ridge Help",
+  shortName: "Blue Ridge Help",
+  themeColor: "#0066d6",
+  backgroundColor: "#ffffff",
   description:
-    "The Corespark Community Center provides resources for our community in Northwest North Carolina and Southwest Virginia through accessible technology.",
+    "Free community resources in Northwest North Carolina and Southwest Virginia: food pantries, treatment and recovery, housing, utilities, prescriptions, jobs and more.",
 };

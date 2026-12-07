@@ -1,0 +1,16 @@
+{
+  "name": "Tri-County Christian Crisis Ministry",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY",
+    "NC_YADKIN"
+  ],
+  "address": "290 North Bridge St., Elkin, NC 28621",
+  "phone": "336-526-1089",
+  "hours": "Monday 1:00-4:00 PM; Wednesday and Friday 9:00 AM-12:00 PM",
+  "description": "Helps families with basic needs including food, utility help, medication and other items. Helps the first 20 clients each day from Elkin, Dobson, Jonesville, State Road, Traphill, Ronda, Roaring River and Thurmond. Funds for services are limited.",
+  "eligibilityNotes": "For food, bring Social Security cards for everyone in the household. For services, bring a cut-off notice, a NC driver license or ID, and proof of household income and bills.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

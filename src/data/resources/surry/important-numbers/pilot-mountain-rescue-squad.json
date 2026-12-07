@@ -1,0 +1,13 @@
+{
+  "name": "Pilot Mountain Rescue Squad",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "301 E. 52 Bypass, Pilot Mountain, NC",
+  "phone": "336-368-4280",
+  "description": "Rescue, medical calls and support. In an emergency, call 911.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

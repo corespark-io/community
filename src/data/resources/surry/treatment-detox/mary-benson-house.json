@@ -1,0 +1,19 @@
+{
+  "name": "Mary Benson House",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "450 Montford Ave., Asheville, NC 28801",
+  "phone": "(828) 252-5280",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women",
+    "Children"
+  ],
+  "programLength": "1 year",
+  "eligibilityNotes": "Must have children under 5 or be pregnant",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

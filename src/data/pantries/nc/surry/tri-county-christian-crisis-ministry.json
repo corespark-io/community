@@ -3,26 +3,24 @@
   "name": "Tri-County Christian Crisis Ministry",
   "id": "",
   "location": {
-    "physical": "290 S Bridge St, Elkin, NC 28621",
-    "mailing": "290 S Bridge St, Elkin, NC 28621",
-    "latitude": 36.2443,
-    "longitude": -80.8495
+    "physical": "290 North Bridge St., Elkin, NC 28621",
+    "mailing": "290 North Bridge St., Elkin, NC 28621"
   },
   "contact": {
     "website": "https://www.tricountyccc.org/",
-    "phone": "(336) 835-2300",
+    "phone": "336-526-1089",
     "email": ""
   },
   "hours": {
-    "monday": "",
+    "monday": "13:00 - 16:00",
     "tuesday": "",
-    "wednesday": "",
+    "wednesday": "09:00 - 12:00",
     "thursday": "",
-    "friday": "",
+    "friday": "09:00 - 12:00",
     "saturday": "",
     "sunday": ""
   },
-  "specialInstructions": "",
+  "specialInstructions": "Helps the first 20 clients each day from Elkin, Dobson, Jonesville, State Road, Traphill, Ronda, Roaring River and Thurmond.\nFor food, bring Social Security cards for everyone in your household.\nFor services, bring a cut-off notice, a NC driver license or ID, and proof of household income and bills. Funds for services are limited.",
   "types": [],
   "services": [],
   "eligibility": {

@@ -1,0 +1,51 @@
+---
+import { countyLabel } from "../../utils/resources.ts";
+interface Props {
+  counties: string[];
+}
+const { counties } = Astro.props;
+---
+
+{
+  counties.length > 1 && (
+    <nav aria-label="Jump to county" class="county-filter">
+      <span class="county-filter-label">Jump to:</span>
+      <ul>
+        {counties.map((c) => (
+          <li>
+            <a href={`#county-${c}`} data-umami-event="county-jump" data-umami-event-county={c}>{countyLabel(c)}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
+<style>
+  .county-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1rem 0 1.5rem;
+  }
+  .county-filter-label {
+    font-weight: 600;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 1px solid var(--color-border-hover);
+    border-radius: 999px;
+  }
+</style>

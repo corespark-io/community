@@ -1,0 +1,18 @@
+{
+  "name": "A Path of Hope",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1675 E. Center St. Ext., Lexington, NC 27292",
+  "phone": "(336) 248-8914",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "28 days + more than 6 months transitional housing",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Oxford House, Inc.",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "365 Dudley Ave., Mount Airy, NC 27030",
+  "phone": "336-708-3053",
+  "website": "https://www.oxfordhousenc.com",
+  "description": "Sober living transitional housing, currently for men only. Call to begin the interview process or go online.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

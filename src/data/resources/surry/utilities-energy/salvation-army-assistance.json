@@ -1,0 +1,14 @@
+{
+  "name": "Salvation Army (utility, clothing and medication help)",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "651 South Street, Mount Airy, NC 27030",
+  "phone": "336-786-4075",
+  "description": "Assistance for Surry County residents, by appointment only. Clothing every Tuesday (once every three months), medication once every six months, power once per year, water once per year (Mount Airy residents only). Food once every three months.",
+  "eligibilityNotes": "Bring identification and Social Security cards for all household members.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

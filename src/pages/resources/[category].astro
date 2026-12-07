@@ -1,0 +1,150 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import ResourceCard from "../../components/resources/ResourceCard.astro";
+import CountyFilter from "../../components/resources/CountyFilter.astro";
+import CrisisBanner from "../../components/resources/CrisisBanner.astro";
+import Disclaimer from "../../components/resources/Disclaimer.astro";
+import { RESOURCE_CATEGORIES } from "../../consts.ts";
+import { groupByCounty, countyLabel } from "../../utils/resources.ts";
+import { breadcrumbJsonLd, listingJsonLd } from "../../utils/seo.ts";
+
+export async function getStaticPaths() {
+  const all = await getCollection("resources");
+  return Object.keys(RESOURCE_CATEGORIES).map((slug) => ({
+    params: { category: slug },
+    props: {
+      slug,
+      entries: all.filter((e) => e.data.category === slug).sort((a, b) => a.data.name.localeCompare(b.data.name)),
+    },
+  }));
+}
+
+const { slug, entries } = Astro.props;
+const category = RESOURCE_CATEGORIES[slug];
+const grouped = groupByCounty(entries);
+const counties = [...grouped.keys()];
+const multi = counties.length > 1;
+const crisis = ["treatment-detox", "bridge-programs", "naloxone", "recovery-meetings"].includes(slug);
+---
+
+<Layout
+  title={category.title}
+  description={category.blurb}
+  jsonLd={[
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Resources", path: "/resources/" },
+      { name: category.title, path: `/resources/${slug}/` },
+    ]),
+    ...entries.map((e) => listingJsonLd(e)),
+  ]}
+>
+  <div class="container resource-page">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/resources/">Resources</a></li>
+        <li aria-current="page">{category.title}</li>
+      </ol>
+    </nav>
+
+    <h1>{category.title}</h1>
+    <p class="lead">{category.blurb}</p>
+
+    {crisis && <CrisisBanner />}
+
+    {
+      entries.length === 0 ? (
+        <p class="empty">
+          We're still adding listings to this category. In the meantime, you can call <a href="tel:211">211</a> to be
+          connected with local help, or browse <a href="/resources/">all resource categories</a>.
+        </p>
+      ) : (
+        <>
+          <CountyFilter counties={counties} />
+          {[...grouped.entries()].map(([county, items]) => (
+            <section aria-labelledby={`county-${county}`} class="county-group">
+              {multi ? (
+                <>
+                  <h2 id={`county-${county}`}>{countyLabel(county)}</h2>
+                  <div class="cards">{items.map((entry) => <ResourceCard entry={entry} headingLevel="h3" />)}</div>
+                </>
+              ) : (
+                <>
+                  <h2 id={`county-${county}`} class="visually-hidden">{countyLabel(county)}</h2>
+                  <div class="cards">{items.map((entry) => <ResourceCard entry={entry} headingLevel="h2" />)}</div>
+                </>
+              )}
+            </section>
+          ))}
+        </>
+      )
+    }
+
+    <section aria-labelledby="related-heading" class="related">
+      <h2 id="related-heading">Related resources</h2>
+      <ul>
+        {
+          category.related.map((r) => (
+            <li>
+              <a href={`/resources/${r}/`}>{RESOURCE_CATEGORIES[r].title}</a>
+            </li>
+          ))
+        }
+        {["clothing-household", "housing-shelters", "free-meals"].includes(slug) ? (
+          <li><a href="/food-pantries/">Food pantries near you</a></li>
+        ) : null}
+      </ul>
+    </section>
+
+    <Disclaimer />
+  </div>
+</Layout>
+
+<style>
+  .resource-page {
+    padding-top: 1.5rem;
+    padding-bottom: 4rem;
+  }
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+  .breadcrumb li + li::before {
+    content: "/";
+    margin-right: 0.5rem;
+    color: var(--color-text-soft);
+  }
+  .lead {
+    font-size: 1.15rem;
+    max-width: 65ch;
+  }
+  .cards {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  }
+  .county-group {
+    margin-bottom: 2rem;
+  }
+  .related {
+    margin-top: 3rem;
+  }
+  .related ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 2rem;
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+  .related a {
+    display: inline-block;
+    padding: 0.5rem 0;
+  }
+</style>

@@ -33,25 +33,29 @@ const clientData = {
 };
 ---
 
-<Layout title="Verify Member">
-  <main class="container">
+<Layout
+  title="Verify Member"
+  description="Confirm that a food pantry or volunteer is a verified member of Blue Ridge Help."
+  noindex
+>
+  <div class="container">
     <h1>Member Verification</h1>
     <div class="help-info">
       <p>Enter a member ID to verify their status.</p>
       <p>
         You can find a member's ID on their membership certificate, or by one of
         the following methods:
-        <ul>
+      </p>
+      <ul>
           <li>
             If the member is a food pantry, click on the member status link on
             their pantry details card in the <a
-              href="/food-pantries"
+              href="/food-pantries/"
               target="_blank"
               rel="noopener noreferrer">Food Pantry Map</a
             >.
           </li>
-        </ul>
-      </p>
+      </ul>
     </div>
 
     <form method="GET" action="" id="verify-form">
@@ -67,7 +71,7 @@ const clientData = {
 
     <!-- Container for The Result Card (Populated by JS) -->
     <div id="result-container"></div>
-  </main>
+  </div>
 </Layout>
 
 <script define:vars={{ clientData }}>
@@ -366,7 +370,7 @@ const clientData = {
   }
   .help-info a {
     color: var(--accent-color);
-    text-decoration: none;
+    text-decoration: underline;
   }
   form {
     display: flex;
@@ -465,7 +469,6 @@ const clientData = {
     color: var(--text-disclaimer);
   }
   :global(.details-content) {
-    border-left: 2px solid var(--input-border);
     padding-left: 1rem;
     margin-top: 0.5rem;
   }
@@ -741,7 +744,7 @@ const clientData = {
   }
   :global(.report-member a) {
     color: var(--accent-color);
-    text-decoration: none;
+    text-decoration: underline;
   }
   :global(.status-badge) {
     display: inline-block;

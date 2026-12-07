@@ -1,0 +1,19 @@
+{
+  "name": "Abba's House",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "225 Patton Avenue, Asheville, NC 28801",
+  "phone": "(828) 254-0471",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women",
+    "Children"
+  ],
+  "programLength": "6-12 months",
+  "eligibilityNotes": "Must have children under 6 or be pregnant",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

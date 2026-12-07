@@ -1,0 +1,13 @@
+{
+  "name": "Westwood Medical of Elkin",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "505 Samaritan's Ridge Ct., Elkin, NC",
+  "phone": "336-258-2151",
+  "description": "Services: Substance Use, Medication Assisted Treatment.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

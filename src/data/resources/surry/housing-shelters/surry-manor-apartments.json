@@ -1,0 +1,13 @@
+{
+  "name": "Surry Manor Apartments",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "100 Surry Manor Ln #45, Dobson, NC 27017",
+  "phone": "336-386-8349",
+  "description": "Low-income apartments for people receiving disability benefits or at least 62 years old.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hugh Chatham Memorial Hospital",
+  "category": "bridge-programs",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "description": "This bridge program allows an individual to be assessed in the emergency department and, if they qualify, the individual can be dosed daily for up to 7 days with Suboxone. Walk in to the Emergency Department and let intake know you are experiencing withdrawals.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

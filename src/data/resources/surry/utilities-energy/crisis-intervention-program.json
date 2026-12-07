@@ -1,0 +1,14 @@
+{
+  "name": "Crisis Intervention Program",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "118 Hamby Rd., Dobson, NC 27017",
+  "phone": "336-401-8700",
+  "description": "Part of LIEAP. Help for someone with a disconnection notice or who is about to run out of heating fuel. Cooling or fan help may be available in summer; call to ask. Can be used more than once a year, up to $600 per year.",
+  "eligibilityNotes": "Household income at or below 150% of the poverty level, in a heating or cooling emergency, with at least one U.S. citizen or eligible alien.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,94 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Sponsors"
+  description="Blue Ridge Help is a free community project sponsored by Corespark, a technology partner that builds and hosts the site."
+>
+  <div class="container sponsors-page">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Sponsors</li>
+      </ol>
+    </nav>
+
+    <h1>Sponsors</h1>
+    <p class="lead">Blue Ridge Help is free to use. It is made possible by our sponsor.</p>
+
+    <section aria-labelledby="corespark-heading" class="sponsor">
+      <a
+        href="https://corespark.io"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="sponsor-logo"
+      >
+        <picture>
+          <source srcset="/assets/sponsors/corespark-white.webp" media="(prefers-color-scheme: dark)" />
+          <img src="/assets/sponsors/corespark.webp" alt="Corespark" width="240" height="58" loading="lazy" />
+        </picture>
+        <span class="visually-hidden">(opens in a new tab)</span>
+      </a>
+      <h2 id="corespark-heading">Corespark</h2>
+      <p>
+        Blue Ridge Help is a project sponsored by Corespark, a technology partner that builds and hosts this site
+        for our neighbors.
+      </p>
+      <p>
+        <a href="https://corespark.io" target="_blank" rel="noopener noreferrer"
+          >corespark.io<span class="visually-hidden"> (opens in a new tab)</span></a
+        >
+      </p>
+    </section>
+
+    <p class="back">
+      See where our listings come from on the <a href="/about/sources/">Sources and Credits</a> page.
+    </p>
+  </div>
+</Layout>
+
+<style>
+  .sponsors-page {
+    max-width: 48rem;
+    padding-top: 1.5rem;
+    padding-bottom: 4rem;
+  }
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+  .breadcrumb li + li::before {
+    content: "/";
+    margin-right: 0.5rem;
+    color: var(--color-text-soft);
+  }
+  .lead {
+    font-size: 1.15rem;
+  }
+  .sponsor {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: var(--color-background-soft);
+  }
+  .sponsor-logo {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+  }
+  .sponsor-logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+  .sponsor h2 {
+    margin-top: 0;
+  }
+  .back {
+    margin-top: 2rem;
+  }
+</style>

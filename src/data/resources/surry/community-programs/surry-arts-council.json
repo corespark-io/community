@@ -1,0 +1,13 @@
+{
+  "name": "Surry Arts Council",
+  "category": "community-programs",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "218 Rockford St., Mount Airy, NC",
+  "phone": "336-786-7998",
+  "description": "Special Friends programs, scholarships and grants.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

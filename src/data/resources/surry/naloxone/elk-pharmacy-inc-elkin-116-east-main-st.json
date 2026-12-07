@@ -1,0 +1,13 @@
+{
+  "name": "Elk Pharmacy Inc.",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "116 East Main St., Elkin, NC",
+  "phone": "336-835-2621",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

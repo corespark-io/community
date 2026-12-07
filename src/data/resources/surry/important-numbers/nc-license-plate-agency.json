@@ -1,0 +1,12 @@
+{
+  "name": "NC License Plate Agency",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-786-5201",
+  "description": "Local phone number for NC License Plate Agency.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

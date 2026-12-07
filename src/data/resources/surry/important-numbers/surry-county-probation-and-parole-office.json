@@ -1,0 +1,12 @@
+{
+  "name": "Surry County Probation and Parole Office",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-783-8500",
+  "description": "Local phone number for Surry County Probation and Parole Office.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

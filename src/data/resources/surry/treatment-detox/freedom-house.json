@@ -1,0 +1,20 @@
+{
+  "name": "Freedom House",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "PO Box 38215, Greensboro, NC 27438",
+  "phone": "(336) 286-7622",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Women",
+    "Children"
+  ],
+  "programLength": "9-12 months + transitional housing",
+  "eligibilityNotes": "Up to 2 children under 11 years old",
+  "cost": "$750 fee",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

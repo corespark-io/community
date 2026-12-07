@@ -1,0 +1,13 @@
+{
+  "name": "Surry County Office of Substance Abuse Recovery",
+  "category": "naloxone",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "114 W. Atkins St., Dobson, NC",
+  "phone": "336-401-8270",
+  "description": "Naloxone (Narcan) is available here.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

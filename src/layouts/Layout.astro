@@ -1,11 +1,23 @@
 ---
+import "../styles/global.css";
 import { pwaInfo } from "virtual:pwa-info";
 import { pwaConfig } from "../pwa-config";
 
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import MetaHelper from "../components/MetaHelper.astro";
-const { title } = Astro.props;
+import Seo from "../components/Seo.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  noindex?: boolean;
+  jsonLd?: object[];
+  type?: string;
+}
+
+const { title, description, image, noindex = false, jsonLd = [], type = "website" } = Astro.props;
+const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
 ---
 
 <!doctype html>
@@ -21,21 +33,45 @@ const { title } = Astro.props;
       content="black-translucent"
     />
     <meta name="apple-mobile-web-app-title" content={pwaConfig.shortName} />
-    <meta name="theme-color" content={pwaConfig.themeColor} />
-    <link rel="apple-touch-icon" href="/logo-192x192.webp" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="/favicon_dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 
-  <MetaHelper/>
+    <Seo
+      title={title}
+      description={description}
+      image={image}
+      noindex={noindex}
+      jsonLd={jsonLd}
+      type={type}
+    />
 
-    <title>{title} | Corespark Community Center</title>
     <script src="/src/pwa.ts"></script>
     {pwaInfo && <Fragment set:html={pwaInfo.webManifest.linkTag} />}
+    {
+      umamiId && (
+        <script
+          defer
+          src="https://analytics.cspark.cc/telemetry.js"
+          data-website-id={umamiId}
+        />
+      )
+    }
   </head>
   <body>
-    <Header title={title} />
-    <main>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <Header />
+    <main id="main" tabindex="-1">
       <slot />
     </main>
     <Footer />
   </body>
 </html>
----
+
+<style is:global>
+  main:focus {
+    outline: none;
+  }
+</style>

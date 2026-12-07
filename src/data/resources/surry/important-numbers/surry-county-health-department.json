@@ -1,0 +1,12 @@
+{
+  "name": "Surry County Health Department",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-401-8400",
+  "description": "Local phone number for Surry County Health Department.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

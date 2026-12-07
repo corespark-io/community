@@ -1,0 +1,14 @@
+{
+  "name": "Salvation Army (medication help)",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "651 South Street, Mount Airy, NC 27030",
+  "phone": "336-786-4075",
+  "description": "Medication help once every six months for Surry County residents, by appointment only.",
+  "eligibilityNotes": "Bring identification and Social Security cards for all household members.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

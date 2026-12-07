@@ -1,0 +1,20 @@
+{
+  "name": "Hope Center",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "Goldsboro and Dunn, NC",
+  "website": "https://www.hopecm.com",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "1 year",
+  "eligibilityNotes": "Scholarships available. Apply online.",
+  "cost": "$700 fee",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

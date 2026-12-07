@@ -1,0 +1,14 @@
+{
+  "name": "Yadkinville Serenity Group (AA)",
+  "category": "recovery-meetings",
+  "counties": [
+    "NC_SURRY",
+    "NC_YADKIN"
+  ],
+  "address": "Yadkinville Presbyterian Church, 209 W. Main St., Yadkinville, NC",
+  "hours": "Tuesday 7:30 PM; Thursday 7:30 PM",
+  "description": "AA meeting. Closed discussion.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

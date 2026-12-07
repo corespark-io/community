@@ -1,0 +1,14 @@
+{
+  "name": "Workforce Unlimited (Elkin)",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1300 North Bridge St., Elkin, NC 28621",
+  "phone": "336-258-2505",
+  "hours": "Monday-Friday 8:00 AM-5:00 PM",
+  "description": "Job placement help.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

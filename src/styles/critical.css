@@ -1,7 +1,6 @@
 /* Only include essential styles needed for first paint */
 :root {
-  --primary-gradient: linear-gradient(to right, #03fff6, #00a1ff, #00ff8f);
-  --accent-color: #00a1ff;
+  --accent-color: #0066d6;
   --background-color: #121428;
   --light-text: #ffffff;
   --text-color: #333333;
@@ -30,7 +29,7 @@ html {
   align-items: center;
   justify-content: center;
   color: var(--light-text);
-  background: linear-gradient(135deg, #165761 0%, var(--background-color) 100%);
+  background: var(--background-color);
   position: relative;
   padding: 2rem 0;
 }
@@ -66,7 +65,7 @@ html {
 }
 
 .btn-primary {
-  background: var(--primary-gradient);
-  color: #fff;
+  background: var(--accent-color);
+  color: var(--color-anti-text, #fcfafa);
   border: none;
 }

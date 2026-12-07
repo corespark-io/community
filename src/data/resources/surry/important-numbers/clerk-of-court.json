@@ -1,0 +1,12 @@
+{
+  "name": "Clerk of Court",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-386-3700",
+  "description": "Local phone number for Clerk of Court.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

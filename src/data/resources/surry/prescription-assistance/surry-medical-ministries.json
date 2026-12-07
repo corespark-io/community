@@ -1,0 +1,14 @@
+{
+  "name": "Surry Medical Ministries",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "951 Rockford St., Mount Airy, NC 27030",
+  "phone": "336-789-5058",
+  "hours": "Tuesday 5:00-8:00 PM; Monday, Wednesday and Thursday 9:00 AM-3:00 PM",
+  "description": "No-fee medical assistance for uninsured and low-income households in Mount Airy and surrounding areas.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

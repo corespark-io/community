@@ -1,0 +1,20 @@
+{
+  "name": "First at Blue Ridge",
+  "category": "treatment-detox",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "32 Knox Rd., Ridgecrest, NC 28770",
+  "phone": "(828) 669-0011",
+  "description": "Zero- or low-cost residential program in North Carolina; Surry County residents may be referred.",
+  "populations": [
+    "Men",
+    "Women"
+  ],
+  "programLength": "1 year + 1 year transitional housing",
+  "eligibilityNotes": "Remainder of fee may be waived",
+  "cost": "$275 fee at entrance",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

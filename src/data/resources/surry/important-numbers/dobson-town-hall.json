@@ -1,0 +1,12 @@
+{
+  "name": "Dobson Town Hall",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-356-8962",
+  "description": "Local phone number for Dobson Town Hall.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

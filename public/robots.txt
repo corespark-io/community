@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://community.corespark.io/sitemap-0.xml
+Sitemap: https://blueridgehelp.org/sitemap-index.xml

@@ -1,0 +1,14 @@
+{
+  "name": "Stone's Throw Ministries (furniture and clothing)",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "103 Fellowship Way, State Road, NC 28676",
+  "phone": "336-366-7591",
+  "hours": "Applications accepted Monday and Thursday",
+  "description": "Furniture, appliances and clothing for people displaced by eviction, fire or similar events.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}
