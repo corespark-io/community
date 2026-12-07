@@ -184,7 +184,7 @@ function init(data: { pantries: PantryRecord[]; mapRadius: number }) {
     button.className = "pantry-marker";
     button.setAttribute("aria-label", `Food pantry: ${p.data.name}`);
     const img = document.createElement("img");
-    img.src = "/assets/icons/markers/food-pantry.webp";
+    img.src = "/assets/icons/markers/food-pantry.svg";
     img.alt = "";
     img.width = 41;
     img.height = 41;
@@ -291,7 +291,7 @@ function init(data: { pantries: PantryRecord[]; mapRadius: number }) {
     el.setAttribute("role", "img");
     el.setAttribute("aria-label", "Your location");
     const img = document.createElement("img");
-    img.src = "/assets/icons/markers/you-are-here.webp";
+    img.src = "/assets/icons/markers/you-are-here.svg";
     img.alt = "";
     img.width = 42;
     img.height = 42;
