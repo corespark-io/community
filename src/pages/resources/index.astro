@@ -1,0 +1,117 @@
+---
+import { getCollection } from "astro:content";
+import { Icon } from "astro-icon/components";
+import Layout from "../../layouts/Layout.astro";
+import Disclaimer from "../../components/resources/Disclaimer.astro";
+import { RESOURCE_CATEGORIES } from "../../consts.ts";
+
+const all = await getCollection("resources");
+const counts = new Map<string, number>();
+for (const e of all) counts.set(e.data.category, (counts.get(e.data.category) ?? 0) + 1);
+---
+
+<Layout
+  title="Community Resources"
+  description="Free and low-cost help in your community: treatment and recovery, housing, utilities, prescriptions, employment, food and important phone numbers."
+>
+  <div class="container resource-index">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li aria-current="page">Resources</li>
+      </ol>
+    </nav>
+
+    <h1>Community Resources</h1>
+    <p class="lead">
+      Find help close to home. Choose a category to see local organizations, how to reach them and who they serve.
+    </p>
+
+    <ul class="grid">
+      <li>
+        <a class="card tile" href="/food-pantries/">
+          <Icon name="mdi:food-apple-outline" class="tile-icon" aria-hidden="true" />
+          <span class="tile-title">Food Pantries</span>
+          <span class="tile-blurb">Find free food near you on our map, with hours and requirements.</span>
+        </a>
+      </li>
+      {
+        Object.entries(RESOURCE_CATEGORIES).map(([slug, c]) => (
+          <li>
+            <a class="card tile" href={`/resources/${slug}/`}>
+              <Icon name={c.icon} class="tile-icon" aria-hidden="true" />
+              <span class="tile-title">{c.title}</span>
+              <span class="tile-blurb">{c.blurb}</span>
+              {counts.get(slug) ? <span class="tile-count">{counts.get(slug)} listings</span> : null}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <Disclaimer />
+  </div>
+</Layout>
+
+<style>
+  .resource-index {
+    padding-top: 1.5rem;
+    padding-bottom: 4rem;
+  }
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+  .breadcrumb li + li::before {
+    content: "/";
+    margin-right: 0.5rem;
+    color: var(--color-text-soft);
+  }
+  .lead {
+    font-size: 1.15rem;
+    max-width: 65ch;
+  }
+  .grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+  }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    height: 100%;
+    color: var(--color-text);
+    text-decoration: none;
+  }
+  .tile:hover {
+    border-color: var(--accent-color);
+  }
+  .tile :global(.tile-icon) {
+    width: 2.25rem;
+    height: 2.25rem;
+    color: var(--accent-color);
+  }
+  .tile-title {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--accent-color);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+  .tile-blurb {
+    color: var(--color-text-soft);
+  }
+  .tile-count {
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+</style>
