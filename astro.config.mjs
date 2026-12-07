@@ -4,7 +4,7 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig } from 'astro/config';
 import icon from "astro-icon";
-import AstroPWA from '@vite-pwa/astro';
+import { AstroPWAIntegration as AstroPWA } from '@vite-pwa/astro';
 import { pwaConfig } from './src/pwa-config.ts';
 
 // https://astro.build/config
@@ -14,7 +14,6 @@ export default defineConfig({
     mode: 'production',
     base: '/',
     scope: '/',
-    includeAssets: ['favicon.ico'],
     registerType: 'autoUpdate',
     manifest: {
       name: pwaConfig.name,
@@ -40,7 +39,7 @@ export default defineConfig({
     pwaAssets: {
       config: true,
     },
-    workbox: {
+    generateSW: {
       cleanupOutdatedCaches: true,
       navigateFallback: null,
       navigateFallbackDenylist: [
