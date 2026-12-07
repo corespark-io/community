@@ -4,7 +4,9 @@ import HeaderLink from "./HeaderLink.astro";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/food-pantries", label: "Food Pantries" },
+  { href: "/resources/", label: "Resources" },
+  { href: "/guides/", label: "Guides" },
+  { href: "/food-pantries", label: "Find Food" },
 ];
 ---
 
@@ -83,6 +85,14 @@ const links = [
   @media (max-width: 480px) {
     .logo-link img {
       width: 160px;
+    }
+    .masthead-inner nav {
+      width: 100%;
+    }
+    .nav-links {
+      justify-content: space-between;
+      gap: 0.25rem 0.5rem;
+      font-size: 0.95rem;
     }
   }
 </style>

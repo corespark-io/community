@@ -42,7 +42,7 @@ test("a category with no listings shows the empty state; others list their entri
   for (const slug of withData) {
     const html = read(join(dist, "resources", slug, "index.html"));
     assert.doesNotMatch(html, /still adding listings/i, slug);
-    assert.match(html, /Source: Surry County Office of Substance Abuse Recovery/, slug);
+    assert.match(html, /Source:\s+Surry County Office of Substance Abuse Recovery/, slug);
     assert.doesNotMatch(html, /id="surry\//, "card ids must not contain slashes");
   }
 });

@@ -9,6 +9,15 @@ import "../styles/base.css";
   description="Find free food pantries near you in Northwest North Carolina and Southwest Virginia, with locations, hours, services and eligibility."
 >
   <Map />
+  <section class="related-resources" aria-labelledby="related-heading">
+    <h2 id="related-heading">More help nearby</h2>
+    <ul>
+      <li><a href="/resources/housing-shelters/">Housing and shelters</a></li>
+      <li><a href="/resources/utilities-energy/">Utility and energy assistance</a></li>
+      <li><a href="/resources/free-meals/">Free meals</a></li>
+      <li><a href="/resources/">All community resources</a></li>
+    </ul>
+  </section>
   <section class="legal-note">
     <h2>Legal Note</h2>
     <p>
@@ -42,6 +51,24 @@ import "../styles/base.css";
 
     .legal-note strong {
       font-weight: 500;
+    }
+
+    .related-resources {
+      max-width: 60rem;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .related-resources ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.5rem;
+      padding-left: 1.25rem;
+    }
+
+    .related-resources a {
+      display: inline-block;
+      padding: 0.5rem 0;
     }
 
     .legal-note h2 {

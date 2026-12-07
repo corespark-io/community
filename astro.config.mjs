@@ -10,6 +10,8 @@ import { tileCachePattern } from './src/utils/basemap.ts';
 
 // https://astro.build/config
 export default defineConfig({
+  // Whitespace compression drops the space between text and a following inline link
+  compressHTML: false,
   site: 'https://community.corespark.io',
   integrations: [mdx(), sitemap(), icon(), AstroPWA({
     mode: 'production',
