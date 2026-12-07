@@ -6,7 +6,7 @@ const { source } = Astro.props;
 ---
 
 <p class="source-line">
-  Source:
+  Source:{" "}
   {source.url ? <a href={source.url} rel="noopener">{source.name}</a> : source.name}
 </p>
 

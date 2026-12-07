@@ -1,6 +1,7 @@
 import { test, before } from "node:test";
 import assert from "node:assert/strict";
 import { join } from "node:path";
+import { readdirSync } from "node:fs";
 import { buildTo, read } from "./helpers/build.ts";
 import { RESOURCE_CATEGORIES } from "../src/consts.ts";
 
@@ -30,9 +31,20 @@ test("the index links to every category and the food pantry map", () => {
   assert.equal(count(html, /<h1[\s>]/g), 1);
 });
 
-test("a category with no listings shows the empty state", () => {
-  const html = read(join(dist, "resources", "naloxone", "index.html"));
-  assert.match(html, /still adding listings/i);
+test("a category with no listings shows the empty state; others list their entries", (t) => {
+  const withData = new Set(readdirSync("src/data/resources/surry"));
+  const empty = Object.keys(RESOURCE_CATEGORIES).find((s) => !withData.has(s));
+  if (!empty) {
+    t.diagnostic("every category has data; empty state not exercised");
+  } else {
+    assert.match(read(join(dist, "resources", empty, "index.html")), /still adding listings/i);
+  }
+  for (const slug of withData) {
+    const html = read(join(dist, "resources", slug, "index.html"));
+    assert.doesNotMatch(html, /still adding listings/i, slug);
+    assert.match(html, /Source: Surry County Office of Substance Abuse Recovery/, slug);
+    assert.doesNotMatch(html, /id="surry\//, "card ids must not contain slashes");
+  }
 });
 
 test("crisis banner appears on crisis-related categories only", () => {

@@ -14,7 +14,7 @@ const tel = toTelHref(d.phone);
 const mapsHref = d.address ? `https://www.openstreetmap.org/search?query=${encodeURIComponent(d.address)}` : null;
 ---
 
-<article class="card resource-card" id={entry.id}>
+<article class="card resource-card" id={entry.id.split("/").pop()}>
   <Heading>{d.name}</Heading>
   <p class="description">{d.description}</p>
   <dl>
