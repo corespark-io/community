@@ -13,7 +13,7 @@ export default defineConfig({
   // Whitespace compression drops the space between text and a following inline link
   compressHTML: false,
   site: 'https://community.corespark.io',
-  integrations: [mdx(), sitemap(), icon(), AstroPWA({
+  integrations: [mdx(), sitemap({ filter: (page) => !/\/404\/?$/.test(page) && !page.includes('/members/verify'), lastmod: new Date() }), icon(), AstroPWA({
     mode: 'production',
     base: '/',
     scope: '/',
@@ -24,6 +24,7 @@ export default defineConfig({
       description: pwaConfig.description,
       theme_color: pwaConfig.themeColor,
       background_color: pwaConfig.backgroundColor,
+      lang: 'en-US',
       display: 'standalone',
       icons: [
         {

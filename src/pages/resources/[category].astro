@@ -7,6 +7,7 @@ import CrisisBanner from "../../components/resources/CrisisBanner.astro";
 import Disclaimer from "../../components/resources/Disclaimer.astro";
 import { RESOURCE_CATEGORIES } from "../../consts.ts";
 import { groupByCounty, countyLabel } from "../../utils/resources.ts";
+import { breadcrumbJsonLd, listingJsonLd } from "../../utils/seo.ts";
 
 export async function getStaticPaths() {
   const all = await getCollection("resources");
@@ -27,7 +28,18 @@ const multi = counties.length > 1;
 const crisis = ["treatment-detox", "bridge-programs", "naloxone", "recovery-meetings"].includes(slug);
 ---
 
-<Layout title={category.title} description={category.blurb}>
+<Layout
+  title={category.title}
+  description={category.blurb}
+  jsonLd={[
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Resources", path: "/resources/" },
+      { name: category.title, path: `/resources/${slug}/` },
+    ]),
+    ...entries.map((e) => listingJsonLd(e)),
+  ]}
+>
   <div class="container resource-page">
     <nav aria-label="Breadcrumb" class="breadcrumb">
       <ol>

@@ -2,13 +2,15 @@
 import Layout from "../layouts/Layout.astro";
 import { Icon } from "astro-icon/components";
 import { RESOURCE_CATEGORIES } from "../consts";
+import { organizationJsonLd, websiteJsonLd } from "../utils/seo.ts";
 import "../styles/base.css";
 
 ---
 
 <Layout
+  jsonLd={[organizationJsonLd(), websiteJsonLd()]}
   title="Welcome"
-  description="Free community resources for Northwest North Carolina and Southwest Virginia: food pantries, treatment and recovery, housing, utilities, prescriptions and more. No sign-ups, no fees."
+  description="Free resources in Northwest NC and Southwest VA: food, treatment and recovery, housing, utilities, prescriptions and more. No sign-ups, no fees."
 >
   <div>
     <aside class="crisis-strip" aria-label="Crisis help">

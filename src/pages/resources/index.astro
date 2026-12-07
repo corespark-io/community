@@ -4,6 +4,7 @@ import { Icon } from "astro-icon/components";
 import Layout from "../../layouts/Layout.astro";
 import Disclaimer from "../../components/resources/Disclaimer.astro";
 import { RESOURCE_CATEGORIES } from "../../consts.ts";
+import { breadcrumbJsonLd } from "../../utils/seo.ts";
 
 const all = await getCollection("resources");
 const counts = new Map<string, number>();
@@ -11,6 +12,7 @@ for (const e of all) counts.set(e.data.category, (counts.get(e.data.category) ??
 ---
 
 <Layout
+  jsonLd={[breadcrumbJsonLd([{ name: "Home", path: "/" }, { name: "Resources", path: "/resources/" }])]}
   title="Community Resources"
   description="Free and low-cost help in your community: treatment and recovery, housing, utilities, prescriptions, employment, food and important phone numbers."
 >
