@@ -127,3 +127,87 @@ export const FREQUENCY_OF_SERVICE: Record<string, string> = {
   OTHER: "Other",
   AS_NEEDED: "As needed",
 };
+
+/*
+  RESOURCES
+*/
+
+// Counties a resource listing can belong to (same keys as SERVICE_AREAS)
+export const RESOURCE_COUNTIES = SERVICE_AREAS;
+
+export interface ResourceCategory {
+  title: string;
+  blurb: string;
+  icon: string;
+  related: string[];
+}
+
+// Resource directory categories, keyed by URL slug
+export const RESOURCE_CATEGORIES: Record<string, ResourceCategory> = {
+  "treatment-detox": {
+    title: "Treatment & Detox",
+    blurb: "Find substance use treatment, detox and recovery programs, including residential and outpatient options.",
+    icon: "mdi:hospital-box-outline",
+    related: ["bridge-programs", "recovery-meetings", "naloxone", "important-numbers"],
+  },
+  "bridge-programs": {
+    title: "Bridge Programs",
+    blurb: "Short-term programs that help people move from treatment or crisis into stable housing, work and recovery.",
+    icon: "mdi:bridge",
+    related: ["treatment-detox", "housing-shelters", "employment"],
+  },
+  "recovery-meetings": {
+    title: "Recovery Meetings",
+    blurb: "Peer support and recovery meetings, including 12-step and faith-based groups, near you.",
+    icon: "mdi:account-group-outline",
+    related: ["treatment-detox", "bridge-programs", "important-numbers"],
+  },
+  naloxone: {
+    title: "Naloxone (Narcan)",
+    blurb: "Where to get naloxone, the medicine that can reverse an opioid overdose, and how to use it.",
+    icon: "mdi:medical-bag",
+    related: ["treatment-detox", "important-numbers", "prescription-assistance"],
+  },
+  "utilities-energy": {
+    title: "Utilities & Energy Assistance",
+    blurb: "Help paying electric, heating, water and other utility bills.",
+    icon: "mdi:flash-outline",
+    related: ["weatherization-repair", "housing-shelters", "important-numbers"],
+  },
+  "weatherization-repair": {
+    title: "Weatherization & Home Repair",
+    blurb: "Programs that insulate, repair and make homes safer and cheaper to heat and cool.",
+    icon: "mdi:home-roof",
+    related: ["utilities-energy", "housing-shelters"],
+  },
+  "prescription-assistance": {
+    title: "Prescription Assistance",
+    blurb: "Programs that help cover the cost of prescriptions and medical supplies.",
+    icon: "mdi:pill",
+    related: ["naloxone", "treatment-detox", "important-numbers"],
+  },
+  "housing-shelters": {
+    title: "Housing & Shelters",
+    blurb: "Emergency shelter, transitional housing and help finding or keeping a home.",
+    icon: "mdi:home-heart",
+    related: ["bridge-programs", "utilities-energy", "clothing-household", "employment"],
+  },
+  "clothing-household": {
+    title: "Clothing & Household Items",
+    blurb: "Free and low-cost clothing, furniture and household goods.",
+    icon: "mdi:tshirt-crew-outline",
+    related: ["housing-shelters", "employment"],
+  },
+  employment: {
+    title: "Employment & Job Help",
+    blurb: "Job search help, training and employers that support people in recovery.",
+    icon: "mdi:briefcase-outline",
+    related: ["bridge-programs", "housing-shelters", "clothing-household"],
+  },
+  "important-numbers": {
+    title: "Important Phone Numbers",
+    blurb: "Crisis lines and key local phone numbers, including 988, 911 and Poison Control.",
+    icon: "mdi:phone-in-talk-outline",
+    related: ["treatment-detox", "naloxone", "recovery-meetings"],
+  },
+};
