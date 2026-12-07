@@ -32,7 +32,8 @@ const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
     />
     <meta name="apple-mobile-web-app-title" content={pwaConfig.shortName} />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" media="(prefers-color-scheme: light)" />
+    <link rel="icon" href="/favicon_dark.ico" sizes="48x48" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 

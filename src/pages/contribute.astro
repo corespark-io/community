@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import Layout from "../layouts/Layout.astro";
 import "../styles/base.css";
 ---
@@ -76,9 +75,11 @@ import "../styles/base.css";
         class="gradient-text"
         >Your Support
     </span></h2>
-      <Image src="/logo.webp" alt="The Corespark Community Logo"
-      width="150" height="150" style="display: block; margin: 2rem auto; border-radius: 12px;" 
-      />
+      <picture>
+        <source srcset="/logo_dark.webp" media="(prefers-color-scheme: dark)" />
+        <img src="/logo.webp" alt="The Corespark Community logo" width="150" height="150"
+          style="display: block; margin: 2rem auto;" />
+      </picture>
       <p>
         Whether it's through a donation, a line of code or simply spreading the word, your contribution
         directly helps your neighbors in Northwest North Carolina and Southwest

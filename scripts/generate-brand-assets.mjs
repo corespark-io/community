@@ -3,10 +3,11 @@
 // Input:  assets/brand-source/heart-neon-original.webp  (original neon artwork, 1024x1024)
 // Output: public/ logo, wordmark, favicon, PWA and social images in the Corespark brand colors.
 //
-// The heart artwork is unchanged; only its gradient is remapped from the old neon stops
-// (#03fff6 > #00a1ff > #00ff8f) to the website's brand stops (#00B4D8 > #0066D6 > #00854B).
+// The heart artwork is unchanged; the neon gradient is replaced with flat brand colors:
+// everything is ink (near-black on light backgrounds, off-white on dark) except the
+// mountain, which is the primary blue (#0066D6 on light, #00B4D8 on dark).
 // The wordmark is "Corespark Community" in Inter 500, like the website's wordmark
-// (near-black with a subtle blue offset shadow; white with a teal shadow on dark).
+// (near-black with a subtle blue offset shadow; off-white with a teal shadow on dark).
 import { readFileSync, writeFileSync } from "node:fs";
 import { chromium } from "@playwright/test";
 
@@ -19,18 +20,7 @@ await page.setContent("<canvas id=c></canvas>");
 
 const result = await page.evaluate(
   async ({ heartB64, fontB64 }) => {
-    const OLD = ["#03fff6", "#00a1ff", "#00ff8f"];
-    const NEW = ["#00B4D8", "#0066D6", "#00854B"];
     const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-    const grad = (stops, t) => {
-      const s = stops.map(rgb);
-      const seg = t < 0.5 ? 0 : 1;
-      const u = t < 0.5 ? t * 2 : (t - 0.5) * 2;
-      return s[seg].map((v, i) => v + (s[seg + 1][i] - v) * u);
-    };
-    const LUT = Array.from({ length: 256 }, (_, i) => grad(OLD, i / 255));
-    const NEWLUT = Array.from({ length: 256 }, (_, i) => grad(NEW, i / 255));
-
     const load = (src) =>
       new Promise((res, rej) => {
         const im = new Image();
@@ -43,30 +33,63 @@ const result = await page.evaluate(
     await font.load();
     document.fonts.add(font);
 
-    // Recolor the heart
-    const hc = new OffscreenCanvas(1024, 1024);
-    const hx = hc.getContext("2d");
-    hx.drawImage(heartImg, 0, 0, 1024, 1024);
-    const data = hx.getImageData(0, 0, 1024, 1024);
-    const d = data.data;
-    for (let p = 0; p < d.length; p += 4) {
-      if (d[p + 3] === 0) continue;
-      let best = 0;
-      let bestD = Infinity;
-      for (let i = 0; i < 256; i++) {
-        const c = LUT[i];
-        const dist = (c[0] - d[p]) ** 2 + (c[1] - d[p + 1]) ** 2 + (c[2] - d[p + 2]) ** 2;
-        if (dist < bestD) {
-          bestD = dist;
-          best = i;
+    // Source pixels + connected components, so the mountain can be colored on its own.
+    const SIZE = 1024;
+    const src = new OffscreenCanvas(SIZE, SIZE);
+    const sx = src.getContext("2d");
+    sx.drawImage(heartImg, 0, 0, SIZE, SIZE);
+    const srcData = sx.getImageData(0, 0, SIZE, SIZE).data;
+    const labels = new Int32Array(SIZE * SIZE);
+    let next = 0;
+    const stack = [];
+    for (let i = 0; i < SIZE * SIZE; i++) {
+      if (labels[i] || srcData[i * 4 + 3] === 0) continue;
+      next++;
+      labels[i] = next;
+      stack.push(i);
+      while (stack.length) {
+        const q = stack.pop();
+        const qx = q % SIZE;
+        const qy = (q / SIZE) | 0;
+        for (let dy = -1; dy <= 1; dy++) {
+          for (let dx = -1; dx <= 1; dx++) {
+            const nx = qx + dx;
+            const ny = qy + dy;
+            if (nx < 0 || ny < 0 || nx >= SIZE || ny >= SIZE) continue;
+            const n = ny * SIZE + nx;
+            if (!labels[n] && srcData[n * 4 + 3] !== 0) {
+              labels[n] = next;
+              stack.push(n);
+            }
+          }
         }
       }
-      const n = NEWLUT[best];
-      d[p] = n[0];
-      d[p + 1] = n[1];
-      d[p + 2] = n[2];
     }
-    hx.putImageData(data, 0, 0);
+    // The mountain body is the component under the middle of the artwork.
+    const mountain = labels[450 * SIZE + 512];
+    if (!mountain) throw new Error("could not find the mountain component");
+
+    const heartCanvas = (ink, accent) => {
+      const c = new OffscreenCanvas(SIZE, SIZE);
+      const x = c.getContext("2d");
+      const out = x.createImageData(SIZE, SIZE);
+      const inkRgb = rgb(ink);
+      const accentRgb = rgb(accent);
+      for (let i = 0; i < SIZE * SIZE; i++) {
+        const o = i * 4;
+        const a = srcData[o + 3];
+        if (a === 0) continue;
+        const color = labels[i] === mountain ? accentRgb : inkRgb;
+        out.data[o] = color[0];
+        out.data[o + 1] = color[1];
+        out.data[o + 2] = color[2];
+        out.data[o + 3] = a;
+      }
+      x.putImageData(out, 0, 0);
+      return c;
+    };
+    const hc = heartCanvas("#111111", "#0066D6");
+    const hcDark = heartCanvas("#fcfafa", "#00B4D8");
 
     const toPng = async (canvas) => {
       const blob = await canvas.convertToBlob({ type: "image/png" });
@@ -83,7 +106,7 @@ const result = await page.evaluate(
       return btoa(s);
     };
 
-    const scaled = (size, pad = 0, bg = null) => {
+    const scaled = (size, pad = 0, bg = null, from = hc) => {
       const c = new OffscreenCanvas(size, size);
       const x = c.getContext("2d");
       x.imageSmoothingQuality = "high";
@@ -92,18 +115,18 @@ const result = await page.evaluate(
         x.fillRect(0, 0, size, size);
       }
       const inner = size * (1 - 2 * pad);
-      x.drawImage(hc, size * pad, size * pad, inner, inner);
+      x.drawImage(from, size * pad, size * pad, inner, inner);
       return c;
     };
 
     // Wordmark: heart + "Corespark" / "Community"
     const W = 1120;
     const H = 341;
-    const wordmark = (ink, shadow) => {
+    const wordmark = (ink, shadow, heart) => {
       const c = new OffscreenCanvas(W, H);
       const x = c.getContext("2d");
       x.imageSmoothingQuality = "high";
-      x.drawImage(hc, 0, 0, H, H);
+      x.drawImage(heart, 0, 0, H, H);
       x.textBaseline = "alphabetic";
       const draw = (text, size, y) => {
         x.font = `500 ${size}px InterBrand`;
@@ -116,8 +139,8 @@ const result = await page.evaluate(
       draw("Community", 112, 300);
       return c;
     };
-    const light = wordmark("#111111", "#0066D6");
-    const dark = wordmark("#fcfafa", "#00B4D8");
+    const light = wordmark("#111111", "#0066D6", hc);
+    const dark = wordmark("#fcfafa", "#00B4D8", hcDark);
 
     const og = new OffscreenCanvas(1200, 630);
     const ox = og.getContext("2d");
@@ -129,18 +152,21 @@ const result = await page.evaluate(
 
     return {
       "logo.webp": await toWebp(hc),
+      "logo_dark.webp": await toWebp(hcDark),
       "logo_w_text.webp": await toWebp(light),
       "logo_w_text_white.webp": await toWebp(dark),
-      "logo-192x192.webp": await toWebp(scaled(192)),
-      "logo-512x512.webp": await toWebp(scaled(512)),
-      "android-chrome-192x192.png": await toPng(scaled(192)),
-      "android-chrome-512x512.png": await toPng(scaled(512)),
+      // PWA / touch icons sit on an opaque white background so they read on any launcher
+      "android-chrome-192x192.png": await toPng(scaled(192, 0.08, "#ffffff")),
+      "android-chrome-512x512.png": await toPng(scaled(512, 0.08, "#ffffff")),
       // maskable: ~20% safe-zone padding on an opaque background
       "logo-maskable-512x512.png": await toPng(scaled(512, 0.2, "#ffffff")),
       "apple-touch-icon.png": await toPng(scaled(180, 0.1, "#ffffff")),
       "favicon-16x16.png": await toPng(scaled(16)),
       "favicon-32x32.png": await toPng(scaled(32)),
       "favicon-48x48.png": await toPng(scaled(48)),
+      "favicon_dark-16x16.png": await toPng(scaled(16, 0, null, hcDark)),
+      "favicon_dark-32x32.png": await toPng(scaled(32, 0, null, hcDark)),
+      "favicon_dark-48x48.png": await toPng(scaled(48, 0, null, hcDark)),
       "logo-og.png": await toPng(og),
     };
   },
@@ -149,29 +175,33 @@ const result = await page.evaluate(
 await browser.close();
 
 for (const [name, b64] of Object.entries(result)) {
-  if (name === "favicon-48x48.png") continue;
+  if (/^favicon(_dark)?-48x48\.png$/.test(name) || name === "favicon_dark-16x16.png" || name === "favicon_dark-32x32.png") continue;
   writeFileSync(`public/${name}`, Buffer.from(b64, "base64"));
 }
 
-// favicon.ico containing 16, 32 and 48 px PNG images
-const pngs = ["favicon-16x16.png", "favicon-32x32.png", "favicon-48x48.png"].map((n) => Buffer.from(result[n], "base64"));
-const sizes = [16, 32, 48];
-const header = Buffer.alloc(6 + 16 * pngs.length);
-header.writeUInt16LE(0, 0);
-header.writeUInt16LE(1, 2);
-header.writeUInt16LE(pngs.length, 4);
-let offset = header.length;
-pngs.forEach((png, i) => {
-  const o = 6 + i * 16;
-  header.writeUInt8(sizes[i], o);
-  header.writeUInt8(sizes[i], o + 1);
-  header.writeUInt8(0, o + 2);
-  header.writeUInt8(0, o + 3);
-  header.writeUInt16LE(1, o + 4);
-  header.writeUInt16LE(32, o + 6);
-  header.writeUInt32LE(png.length, o + 8);
-  header.writeUInt32LE(offset, o + 12);
-  offset += png.length;
-});
-writeFileSync("public/favicon.ico", Buffer.concat([header, ...pngs]));
-console.log("generated", Object.keys(result).length - 1 + 1, "files");
+// favicon.ico (light) and favicon_dark.ico, each containing 16, 32 and 48 px PNG images
+function writeIco(file, prefix) {
+  const pngs = [16, 32, 48].map((n) => Buffer.from(result[`${prefix}-${n}x${n}.png`], "base64"));
+  const sizes = [16, 32, 48];
+  const header = Buffer.alloc(6 + 16 * pngs.length);
+  header.writeUInt16LE(0, 0);
+  header.writeUInt16LE(1, 2);
+  header.writeUInt16LE(pngs.length, 4);
+  let offset = header.length;
+  pngs.forEach((png, i) => {
+    const o = 6 + i * 16;
+    header.writeUInt8(sizes[i], o);
+    header.writeUInt8(sizes[i], o + 1);
+    header.writeUInt8(0, o + 2);
+    header.writeUInt8(0, o + 3);
+    header.writeUInt16LE(1, o + 4);
+    header.writeUInt16LE(32, o + 6);
+    header.writeUInt32LE(png.length, o + 8);
+    header.writeUInt32LE(offset, o + 12);
+    offset += png.length;
+  });
+  writeFileSync(file, Buffer.concat([header, ...pngs]));
+}
+writeIco("public/favicon.ico", "favicon");
+writeIco("public/favicon_dark.ico", "favicon_dark");
+console.log("generated brand assets");
