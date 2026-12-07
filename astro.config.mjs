@@ -24,15 +24,22 @@ export default defineConfig({
       display: 'standalone',
       icons: [
         {
-          src: 'logo-192x192.webp',
+          src: 'android-chrome-192x192.png',
           sizes: '192x192',
-          type: 'image/webp'
+          type: 'image/png',
+          purpose: 'any'
         },
         {
-          src: 'logo-512x512.webp',
+          src: 'android-chrome-512x512.png',
           sizes: '512x512',
-          type: 'image/webp',
-          purpose: 'any maskable'
+          type: 'image/png',
+          purpose: 'any'
+        },
+        {
+          src: 'logo-maskable-512x512.png',
+          sizes: '512x512',
+          type: 'image/png',
+          purpose: 'maskable'
         }
       ],
     },

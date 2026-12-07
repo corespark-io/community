@@ -24,7 +24,7 @@ const pageTitle = props.title ? `${props.title} | ${baseName}` : baseName;
 const description = props.description ?? pwaConfig?.description ?? '';
 const pathname = props.pathname ?? String((Astro as any).url?.pathname ?? '/');
 const canonical = props.canonical ?? `${site}${pathname.startsWith('/') ? pathname : '/' + pathname}`;
-const image = props.image ?? '/logo-512x512.webp';
+const image = props.image ?? '/logo-og.png';
 const imageUrl = new URL(image, site).href;
 const imageAlt = props.imageAlt ?? baseName;
 const keywords = props.keywords ?? 'community center, events, volunteers, workshops, local resources, inclusive';
@@ -37,7 +37,7 @@ const jsonLd: Record<string, any> = {
   '@type': 'Organization',
   name: pwaConfig?.name ?? baseName,
   url: site,
-  logo: new URL('/logo-192x192.webp', site).href,
+  logo: new URL('/android-chrome-192x192.png', site).href,
   description,
 };
 
