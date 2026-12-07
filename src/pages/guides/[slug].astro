@@ -1,0 +1,114 @@
+---
+import { getCollection, render } from "astro:content";
+import Layout from "../../layouts/Layout.astro";
+import { RESOURCE_CATEGORIES } from "../../consts.ts";
+
+export async function getStaticPaths() {
+  const guides = await getCollection("guides");
+  return guides.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, description, updated, sources, related } = entry.data;
+---
+
+<Layout title={title} description={description}>
+  <article class="container guide">
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li aria-current="page">{title}</li>
+      </ol>
+    </nav>
+    <h1>{title}</h1>
+    <div class="prose"><Content /></div>
+
+    {
+      related.length > 0 && (
+        <section aria-labelledby="help-heading" class="help">
+          <h2 id="help-heading">Find help near you</h2>
+          <ul>
+            {related
+              .filter((r) => r in RESOURCE_CATEGORIES)
+              .map((r) => (
+                <li>
+                  <a href={`/resources/${r}/`}>{RESOURCE_CATEGORIES[r].title}</a>
+                </li>
+              ))}
+          </ul>
+        </section>
+      )
+    }
+
+    <section aria-labelledby="sources-heading" class="sources">
+      <h2 id="sources-heading">Sources</h2>
+      <ul>
+        {
+          sources.map((s) => (
+            <li>
+              <a href={s.url} rel="noopener" target="_blank">
+                {s.name}
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="note">
+        This guide is general information, not medical or legal advice. Last updated
+        <time datetime={updated.toISOString().slice(0, 10)}>{updated.toISOString().slice(0, 10)}</time>.
+      </p>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  .guide {
+    max-width: 48rem;
+    padding-top: 1.5rem;
+    padding-bottom: 4rem;
+  }
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+    font-size: 0.9rem;
+  }
+  .breadcrumb li + li::before {
+    content: "/";
+    margin-right: 0.5rem;
+    color: var(--color-text-soft);
+  }
+  .prose {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+  .prose :global(h2) {
+    margin-top: 2rem;
+  }
+  .prose :global(ul),
+  .prose :global(ol) {
+    padding-left: 1.5rem;
+  }
+  .prose :global(li) {
+    margin-bottom: 0.5rem;
+  }
+  .help,
+  .sources {
+    margin-top: 2.5rem;
+  }
+  .help a,
+  .sources a {
+    display: inline-block;
+    padding: 0.25rem 0;
+  }
+  .note {
+    color: var(--text-disclaimer);
+    font-size: 0.9rem;
+  }
+</style>
