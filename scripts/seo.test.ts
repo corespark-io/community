@@ -115,3 +115,16 @@ test("JSON-LD text cannot break out of its script tag", async () => {
   assert.ok(!out.includes("</script>") && !out.includes("<"));
   assert.equal(JSON.parse(out).name, "</script><script>alert(1)</script>");
 });
+
+test("home links an unconditional icon of at least 48px (multiple of 48) that Google can use", () => {
+  const dist = buildTo("favicon-google");
+  const html = read(`${dist}/index.html`);
+  const icons = [...html.matchAll(/<link\s[^>]*rel="icon"[^>]*>/g)].map((m) => m[0]);
+  const usable = icons.filter((t) => {
+    const size = Number(t.match(/sizes="(\d+)x\1"/)?.[1] ?? 0);
+    return size >= 48 && size % 48 === 0 && !/media=/.test(t) && /href="\/[^"]+\.(png|svg|ico)"/.test(t);
+  });
+  assert.ok(usable.length > 0, "need a rel=icon link, >=48px and a multiple of 48, with no media condition");
+  const href = usable[0].match(/href="([^"]+)"/)![1];
+  assert.ok(existsSync(join(dist, href)), `${href} is in the build`);
+});
