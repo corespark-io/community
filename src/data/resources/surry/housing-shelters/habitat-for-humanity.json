@@ -1,0 +1,13 @@
+{
+  "name": "Habitat for Humanity",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "217 S. South St., Mount Airy, NC",
+  "phone": "336-786-4663",
+  "description": "Affordable housing.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Children's Center",
+  "category": "community-programs",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "520 North Main St., Dobson, NC",
+  "phone": "336-386-9144",
+  "description": "Programs supporting prevention, intervention and treatment of child abuse.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Mount Airy Rescue Squad",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "425 Frederick St., Mount Airy, NC",
+  "phone": "336-786-6797",
+  "description": "Rescue, medical calls and support. In an emergency, call 911.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

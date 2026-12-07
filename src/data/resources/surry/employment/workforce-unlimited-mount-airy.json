@@ -1,0 +1,14 @@
+{
+  "name": "Workforce Unlimited (Mount Airy)",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "184 West Independence Blvd., Mount Airy, NC 27030",
+  "phone": "336-789-8220",
+  "hours": "Monday-Friday 8:00 AM-5:00 PM",
+  "description": "Job placement help.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

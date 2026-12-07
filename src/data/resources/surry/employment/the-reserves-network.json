@@ -1,0 +1,16 @@
+{
+  "name": "The Reserves Network",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY",
+    "NC_YADKIN",
+    "NC_WILKES"
+  ],
+  "address": "1124 North Bridge St., Elkin, NC 28621",
+  "phone": "336-835-2559",
+  "hours": "Monday-Friday 8:00 AM-5:00 PM",
+  "description": "Temporary job placement for people in Yadkin County and parts of Surry and Wilkes counties.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

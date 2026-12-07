@@ -1,0 +1,13 @@
+{
+  "name": "American Red Cross",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "844 Westlake Dr., Mount Airy, NC",
+  "phone": "336-786-4183",
+  "description": "Help during and after emergencies.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

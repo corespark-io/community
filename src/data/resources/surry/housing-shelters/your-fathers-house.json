@@ -1,0 +1,14 @@
+{
+  "name": "Your Father's House",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "3508 Zephyr Rd., Elkin, NC 28621",
+  "phone": "(336) 366-3709",
+  "website": "https://www.yourfathershouse.org",
+  "description": "A safe, supportive home for recovery, with Bible study, church attendance and the Alcoholics Anonymous program. Applications are online.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

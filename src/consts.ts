@@ -204,10 +204,22 @@ export const RESOURCE_CATEGORIES: Record<string, ResourceCategory> = {
     icon: "mdi:briefcase-outline",
     related: ["bridge-programs", "housing-shelters", "clothing-household"],
   },
+  "free-meals": {
+    title: "Free Meals",
+    blurb: "Community meals, drive-through pickups and free lunches near you.",
+    icon: "mdi:silverware-fork-knife",
+    related: ["housing-shelters", "clothing-household", "utilities-energy"],
+  },
+  "community-programs": {
+    title: "Family, Youth & Community Programs",
+    blurb: "Youth and family counseling, senior services, recreation, arts and hospice support.",
+    icon: "mdi:account-heart-outline",
+    related: ["employment", "housing-shelters", "important-numbers"],
+  },
   "important-numbers": {
     title: "Important Phone Numbers",
     blurb: "Crisis lines and key local phone numbers, including 988, 911 and Poison Control.",
     icon: "mdi:phone-in-talk-outline",
-    related: ["treatment-detox", "naloxone", "recovery-meetings"],
+    related: ["treatment-detox", "naloxone", "recovery-meetings", "community-programs"],
   },
 };

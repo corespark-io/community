@@ -1,0 +1,15 @@
+{
+  "name": "Yokefellow Co-Operative (prescription help)",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "461 North South St., Mount Airy, NC 27030",
+  "phone": "336-789-5838",
+  "hours": "Monday-Friday 9:00-11:15 AM",
+  "description": "Prescription help up to $100 every three months, but not more than four times in a two-year period. Not available for pain medications.",
+  "eligibilityNotes": "Applicants must have no insurance and bring the prescription.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

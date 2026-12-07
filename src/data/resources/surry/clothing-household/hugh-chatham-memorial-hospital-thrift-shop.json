@@ -1,0 +1,13 @@
+{
+  "name": "Hugh Chatham Memorial Hospital Thrift Shop",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "103 W. Main St., Elkin, NC 28621",
+  "hours": "Tuesday-Friday 9:30 AM-5:00 PM; Saturday 9:30 AM-2:00 PM",
+  "description": "Furniture, clothing, small appliances and other items at low cost.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

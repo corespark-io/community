@@ -80,7 +80,7 @@ const crisis = ["treatment-detox", "bridge-programs", "naloxone", "recovery-meet
             </li>
           ))
         }
-        {slug === "clothing-household" || slug === "housing-shelters" ? (
+        {["clothing-household", "housing-shelters", "free-meals"].includes(slug) ? (
           <li><a href="/food-pantries/">Food pantries near you</a></li>
         ) : null}
       </ul>

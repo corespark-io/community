@@ -1,0 +1,13 @@
+{
+  "name": "Grace Clinic",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "948 Johnson Ridge Rd., Elkin, NC 28621",
+  "phone": "336-835-1467",
+  "description": "Low or no cost care for uninsured people: regular checkups, health monitoring for conditions like diabetes, heart disease and high blood pressure, many laboratory services and help with some medications.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

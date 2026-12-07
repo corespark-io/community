@@ -1,0 +1,15 @@
+{
+  "name": "HUD / Section 8",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1218 State St., Mount Airy, NC 27030",
+  "phone": "336-904-0300",
+  "hours": "HUD representative available Mondays 9:00 AM-3:30 PM",
+  "description": "Helps very low-income, elderly and disabled people afford a safe place to live in single family homes, townhomes or apartments of their choice that meet program requirements. If you qualify, you are issued a voucher right away unless there is a waiting list.",
+  "eligibilityNotes": "Bring proof of income and all assets for the whole family.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

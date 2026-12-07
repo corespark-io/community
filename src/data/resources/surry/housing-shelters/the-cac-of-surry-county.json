@@ -1,0 +1,13 @@
+{
+  "name": "The CAC of Surry County",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "213 Broad St., Mount Airy, NC 27030",
+  "phone": "336-786-9586",
+  "description": "A 10-unit low-income apartment complex under The Arc of North Carolina. Some units are income-based.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "South Village Apartments",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1348 Carolina Ct., Mount Airy, NC 27030",
+  "phone": "336-789-4146",
+  "description": "Two- and three-bedroom apartments for low-income families.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

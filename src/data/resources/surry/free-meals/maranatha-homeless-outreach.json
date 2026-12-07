@@ -1,0 +1,13 @@
+{
+  "name": "Maranatha Homeless Outreach",
+  "category": "free-meals",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "512 West Pine St., Mount Airy, NC 27030",
+  "hours": "Friday nights",
+  "description": "Free meals.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

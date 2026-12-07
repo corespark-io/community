@@ -1,0 +1,15 @@
+{
+  "name": "Salvation Army (clothing assistance)",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "651 South Street, Mount Airy, NC 27030",
+  "phone": "336-786-4075",
+  "hours": "Clothing available Tuesdays, by appointment",
+  "description": "Clothing for Surry County residents, once every three months.",
+  "eligibilityNotes": "Bring identification and Social Security cards for all household members.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

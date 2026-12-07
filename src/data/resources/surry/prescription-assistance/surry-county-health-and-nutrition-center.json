@@ -1,0 +1,13 @@
+{
+  "name": "Surry County Health and Nutrition Center",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "118 Hamby Rd., Dobson, NC 27017",
+  "phone": "336-401-8400",
+  "description": "Low or no cost services for uninsured people. Medical and prescription assistance programs: affordable pharmacies, prescription drugs, help paying for medical care, vision and eye care, hearing health and flights for health emergencies. Dental care is at the center's 122 Hamby Rd. location.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

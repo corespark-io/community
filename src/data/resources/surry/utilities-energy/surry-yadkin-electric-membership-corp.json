@@ -1,0 +1,14 @@
+{
+  "name": "Surry-Yadkin Electric Membership Corp.",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY",
+    "NC_YADKIN"
+  ],
+  "address": "510 South Main St., Dobson, NC 27017",
+  "phone": "336-356-8241",
+  "description": "Its \"Round Up\" fund may help low-income families and individuals with their electric bill. Call or visit the local office to pick up an application.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

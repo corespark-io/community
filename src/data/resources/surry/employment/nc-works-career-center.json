@@ -1,0 +1,14 @@
+{
+  "name": "NC Works Career Center",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "942 West Pine St., Mount Airy, NC 27030",
+  "phone": "336-415-6120",
+  "hours": "Monday-Thursday 8:30 AM-4:30 PM; Friday 8:30 AM-12:00 PM",
+  "description": "Employer-linked training, individual employment plans, retraining, basic skills, career planning, childcare help, transportation help and job search help.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

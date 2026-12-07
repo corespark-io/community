@@ -1,0 +1,13 @@
+{
+  "name": "The Shepherd's House",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "246 Spring St., Mount Airy, NC 27030",
+  "phone": "336-786-1420",
+  "description": "Homeless shelter for single women and families, bridging the gap between homelessness and permanent housing. Also helps people at risk of entering shelters with utility bills, rent and food.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

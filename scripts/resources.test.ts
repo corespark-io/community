@@ -16,12 +16,14 @@ const valid = {
   source: { name: "Surry County Office of Substance Abuse Recovery" },
 };
 
-test("the eleven categories from the packet exist with titles and valid related links", () => {
+test("the categories from the packet exist with titles and valid related links", () => {
   const slugs = Object.keys(RESOURCE_CATEGORIES);
   assert.deepEqual(slugs.sort(), [
     "bridge-programs",
     "clothing-household",
+    "community-programs",
     "employment",
+    "free-meals",
     "housing-shelters",
     "important-numbers",
     "naloxone",

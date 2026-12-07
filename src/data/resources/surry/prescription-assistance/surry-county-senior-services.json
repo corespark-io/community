@@ -1,0 +1,14 @@
+{
+  "name": "Surry County Senior Services",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "1218 State St. Suite 200, Mount Airy, NC 27030",
+  "phone": "336-783-8500",
+  "description": "Free or reduced-cost medications for Surry County residents.",
+  "eligibilityNotes": "Must be uninsured, not receiving help from another program, and meet income guidelines.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

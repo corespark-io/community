@@ -1,0 +1,15 @@
+{
+  "name": "Low Income Energy Assistance Program (LIEAP)",
+  "category": "utilities-energy",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "118 Hamby Rd., Dobson, NC 27017",
+  "phone": "336-401-8700",
+  "description": "A federally funded program that helps with heating bills.",
+  "hours": "Dec. 1 to Dec. 31 (or until funds run out): adults 60 and older, or people with disabilities. Jan. 1 to Mar. 31 (or until funds run out): any eligible household. Cooling help may be available in summer; call to ask.",
+  "eligibilityNotes": "Household income at or below 130% of the poverty guidelines and resources of $2,200 or less. At least one U.S. citizen or eligible non-citizen in the household. Bring income verification for everyone in the household.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

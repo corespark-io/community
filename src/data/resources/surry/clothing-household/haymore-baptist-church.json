@@ -1,0 +1,14 @@
+{
+  "name": "Haymore Baptist Church",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "319 Rockford St., Mount Airy, NC 27030",
+  "phone": "336-786-7435",
+  "hours": "Thursday 9:00 AM-12:00 PM",
+  "description": "Food and clothing for Surry County residents.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

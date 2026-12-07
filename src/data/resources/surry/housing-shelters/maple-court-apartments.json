@@ -1,0 +1,13 @@
+{
+  "name": "Maple Court Apartments",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "338 Pippen St., Mount Airy, NC 27030",
+  "phone": "336-786-5018",
+  "description": "Rent is based on income for some of the apartments.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

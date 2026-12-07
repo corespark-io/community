@@ -1,0 +1,12 @@
+{
+  "name": "Lyn's Medical Loan Closet",
+  "category": "prescription-assistance",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-415-4257",
+  "description": "Loans durable medical equipment free of charge to any Surry County resident, regardless of income, for a renewable 90-day term. Most equipment needs no doctor's prescription. Equipment is cleaned and, if needed, repaired after each use.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

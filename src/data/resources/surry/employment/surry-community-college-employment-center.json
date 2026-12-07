@@ -1,0 +1,13 @@
+{
+  "name": "Surry Community College Employment Center",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "603 South Main St., Dobson, NC 27017",
+  "phone": "336-386-8121",
+  "description": "In the student development area of the \"A\" building. Help with job search, resume preparation, job development, job referral, career assessment and counseling. Job information terminals and internet access are available.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

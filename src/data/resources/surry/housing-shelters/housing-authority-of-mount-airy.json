@@ -1,0 +1,15 @@
+{
+  "name": "Housing Authority of Mount Airy",
+  "category": "housing-shelters",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "505 Jeffries St., Mount Airy, NC 27030",
+  "phone": "336-786-8321",
+  "hours": "Applications may be picked up Monday-Friday 8:00 AM-12:00 PM and 1:00-4:30 PM",
+  "description": "300 units for families, seniors and people receiving disability benefits. After you complete the application, an appointment is set for an interview.",
+  "eligibilityNotes": "Bring Social Security cards and birth certificates for everyone in the household, state-issued ID for adults, and proof of all household income.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}

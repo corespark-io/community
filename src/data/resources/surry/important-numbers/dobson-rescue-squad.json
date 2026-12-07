@@ -1,0 +1,13 @@
+{
+  "name": "Dobson Rescue Squad",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "address": "246 Rockford Rd., Dobson, NC",
+  "phone": "336-374-4100",
+  "description": "Rescue, medical calls and support. In an emergency, call 911.",
+  "source": {
+    "name": "Surry County Office of Substance Abuse Recovery"
+  }
+}
