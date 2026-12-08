@@ -14,15 +14,15 @@
     "email": ""
   },
   "hours": {
-    "monday": "",
-    "tuesday": "",
-    "wednesday": "",
-    "thursday": "",
-    "friday": "",
+    "monday": "09:00-16:30",
+    "tuesday": "09:00-16:30",
+    "wednesday": "09:00-16:30",
+    "thursday": "09:00-16:30",
+    "friday": "09:00-16:30",
     "saturday": "",
     "sunday": ""
   },
-  "specialInstructions": "",
+  "specialInstructions": "Hours from the Helping Hands Foundation of Surry County Resource Guide (February 2022); call to confirm.",
   "types": [],
   "services": [],
   "eligibility": {

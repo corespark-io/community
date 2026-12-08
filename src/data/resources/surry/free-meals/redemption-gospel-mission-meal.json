@@ -1,0 +1,12 @@
+{
+  "name": "Redemption Gospel Mission Meal",
+  "category": "free-meals",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "hours": "Monday-Friday 12:00 PM",
+  "description": "Free meal.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

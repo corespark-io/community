@@ -1,12 +1,13 @@
 {
-  "name": "Magistrates Office",
+  "name": "Magistrate's Office (Dobson)",
   "category": "important-numbers",
   "counties": [
     "NC_SURRY"
   ],
-  "phone": "336-386-8631",
-  "description": "Local phone number for Magistrates Office.",
+  "phone": "336-386-3719",
+  "description": "Magistrate's office for Surry County in Dobson. This number replaces the 336-386-8631 listed in the county packet, which appears to be out of date.",
   "source": {
-    "name": "Surry County Office of Substance Abuse Recovery"
+    "name": "Surry County Elected Officials Directory (2022)",
+    "url": "https://cms2.revize.com/revize/surry/departments/(a_through_j)/board_of_elections/docs/2022%20elected%20officials%20directory.pdf"
   }
 }

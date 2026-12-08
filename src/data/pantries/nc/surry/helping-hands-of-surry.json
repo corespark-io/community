@@ -1,13 +1,15 @@
 {
   "claimed": false,
-  "name": "Helping Hands of Surry",
+  "name": "Helping Hands Foundation of Surry County",
   "id": "",
   "location": {
     "physical": "227 Rockford St., Mount Airy, NC",
-    "mailing": "227 Rockford St., Mount Airy, NC"
+    "mailing": "227 Rockford St., Mount Airy, NC",
+    "latitude": 36.49719533522809,
+    "longitude": -80.60877007980234
   },
   "contact": {
-    "website": "",
+    "website": "https://helpinghandsofsurry.org/",
     "phone": "(336) 673-0215",
     "email": ""
   },
@@ -20,11 +22,13 @@
     "saturday": "",
     "sunday": ""
   },
-  "specialInstructions": "For residents of Surry County. Bring ID and Social Security cards for all family members. You can receive help every two months. Also offers clothing, toiletries and utility assistance. Free lunch is served Mondays and Thursdays 11:30 AM to 2:30 PM.",
+  "specialInstructions": "For residents of Surry County. Bring ID and Social Security cards for all family members. You can receive help every two months. Also offers clothing, toiletries and utility assistance. Free lunch is served Mondays and Thursdays 11:30 AM to 2:30 PM. Hours and services may have changed since the move to this address, so please call to confirm before visiting.",
   "types": [],
   "services": [],
   "eligibility": {
-    "serviceArea": ["NC_SURRY"],
+    "serviceArea": [
+      "NC_SURRY"
+    ],
     "documents": [],
     "frequency": {
       "increment": "",

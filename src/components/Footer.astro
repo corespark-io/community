@@ -89,22 +89,24 @@ const today = new Date();
       <div class="footer-contact">
         <h2>Contact Us</h2>
         <div class="contact-item">
-          <Icon name="mdi:map-marker-outline" class="contact-icon" />
-          <span>Elkin, North Carolina</span>
-        </div>
-        <div class="contact-item">
           <Icon name="mdi:email-outline" class="contact-icon" />
-          <a class="contact-link" href="mailto:connect@corespark.io"
+          <a class="contact-link" href="mailto:community@corespark.io"
             >community@corespark.io</a
           >
-        </div>
-        <div class="contact-item">
-          <Icon name="mdi:phone-outline" class="contact-icon" />
-          <a class="contact-link" href="tel:3364432223">(336) 443-2223</a>
         </div>
       </div>
 
     </div>
+
+    <figure class="footer-verse">
+      <blockquote>
+        <p>
+          Bear one another&rsquo;s burdens &mdash; in this way you will be
+          fulfilling the Torah&rsquo;s true meaning, which the Messiah upholds.
+        </p>
+      </blockquote>
+      <figcaption>&mdash; Galatians 6:2</figcaption>
+    </figure>
 
     <!-- Bottom bar with copyright -->
     <div class="footer-bottom">
@@ -265,6 +267,30 @@ const today = new Date();
   .contact-link:hover {
     color: var(--accent);
     background: transparent;
+  }
+
+  .footer-verse {
+    max-width: 60ch;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+  }
+
+  .footer-verse blockquote {
+    margin: 0;
+  }
+
+  .footer-verse p {
+    margin: 0 0 0.5rem;
+    font-style: italic;
+    line-height: 1.6;
+    color: var(--color-text);
+    text-wrap: pretty;
+  }
+
+  .footer-verse figcaption {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-text-soft);
   }
 
   .footer-bottom {

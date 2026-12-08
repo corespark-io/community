@@ -1,0 +1,12 @@
+{
+  "name": "Mount Airy City Police (non-emergency)",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-786-3535",
+  "description": "Non-emergency number for Mount Airy City Police. For emergencies, call 911.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

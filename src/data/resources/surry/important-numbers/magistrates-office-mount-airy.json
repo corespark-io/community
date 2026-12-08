@@ -1,0 +1,12 @@
+{
+  "name": "Magistrate's Office (Mount Airy)",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-789-3300",
+  "description": "Magistrate's office in Mount Airy.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

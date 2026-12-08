@@ -1,0 +1,13 @@
+{
+  "name": "Grace's Closet",
+  "category": "clothing-household",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-786-6155",
+  "hours": "Monday-Friday 8:00 AM-4:30 PM",
+  "description": "Clothing closet.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

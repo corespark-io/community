@@ -5,14 +5,14 @@ import "../styles/base.css";
 
 <Layout
   title="Contribute"
-  description="Help your neighbors by donating, volunteering, sharing a resource or contributing code to Blue Ridge Help."
+  description="Help your neighbors by donating, volunteering, sharing a resource or helping us develop Blue Ridge Help."
 >
   <div>
     <section class="hero-section">
       <div class="hero-content">
         <h1 class="gradient-text">Get Involved</h1>
         <p class="subtitle">
-          Blue Ridge Help is built by and for the community. Here are two
+          Blue Ridge Help is built by and for the community. Here are three
           ways you can help us grow.
         </p>
       </div>
@@ -43,29 +43,39 @@ import "../styles/base.css";
 
         <div class="contribute-card">
           <div class="card-content">
-            <h3>Contribute on GitHub</h3>
+            <h3>Share a Resource</h3>
             <p>
-              This entire project is open source! We welcome developers of all
-              skill levels to help us build new features, fix bugs, and make our
-              resources even more accessible.
+              Do you run a program, keep a resource packet or know of free help
+              our neighbors should hear about? Send it our way and we'll work
+              to add it to the directory.
             </p>
             <p>
-              If you aren't a developer but want to help, we still have many
-              ways you can contribute! Check out our GitHub repository for ideas
-              on documentation, design, and outreach.
+              Photos or PDFs of printed packets are welcome, too.
             </p>
           </div>
           <a
-            href="https://github.com/corespark-io/community"
+            href="mailto:community@corespark.io?subject=Resource%20to%20share"
             class="cta-button"
-            target="_blank"
-            rel="noopener noreferrer"
           >
-            View the Repository
+            Email Us a Resource
           </a>
-          <small class="card-note">
-            (Find an issue, fork the repo, and submit a pull request!)
-          </small>
+        </div>
+
+        <div class="contribute-card">
+          <div class="card-content">
+            <h3>Interested in helping us develop?</h3>
+            <p>
+              We welcome developers, designers and writers who want to help
+              make these resources even more accessible.
+            </p>
+            <p>
+              Not a developer? We still have many ways you can help, from
+              documentation to outreach.
+            </p>
+          </div>
+          <a href="mailto:community@corespark.io" class="cta-button">
+            Reach out to us at community@corespark.io
+          </a>
         </div>
       </div>
     </section>
@@ -81,7 +91,7 @@ import "../styles/base.css";
           style="display: block; margin: 2rem auto;" />
       </picture>
       <p>
-        Whether it's through a donation, a line of code or simply spreading the word, your contribution
+        Whether it's through a donation, your time and skills or simply spreading the word, your contribution
         directly helps your neighbors in Northwest North Carolina and Southwest
         Virginia. Thank you for being part of this community.
       </p>
@@ -111,7 +121,7 @@ import "../styles/base.css";
     }
 
     .page-section {
-      max-width: 900px;
+      max-width: 1100px;
       margin: 4rem auto;
       padding: 0 1.5rem;
     }
@@ -139,7 +149,7 @@ import "../styles/base.css";
 
     @media (min-width: 768px) {
       .contribute-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       }
     }
 

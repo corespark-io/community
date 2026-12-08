@@ -1,0 +1,13 @@
+{
+  "name": "Imogene Baptist Church Meals",
+  "category": "free-meals",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-320-3737",
+  "hours": "Monday-Friday 11:00 AM; Tuesdays 5:30 PM",
+  "description": "Free meals.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

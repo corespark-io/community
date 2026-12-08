@@ -1,0 +1,13 @@
+{
+  "name": "Veterans Service Office (Mount Airy)",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-783-8824",
+  "hours": "Monday-Friday 8:30 AM-4:30 PM",
+  "description": "Help for veterans. Ask to speak with Kevin Hege.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

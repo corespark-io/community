@@ -1,0 +1,13 @@
+{
+  "name": "Miss Angel's Heavenly Pies Meal",
+  "category": "free-meals",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-786-1537",
+  "hours": "Wednesdays 5:30 PM",
+  "description": "Free community meal.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

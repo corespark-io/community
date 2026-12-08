@@ -1,0 +1,12 @@
+{
+  "name": "Mayberry Taxi",
+  "category": "important-numbers",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-755-3953",
+  "description": "Taxi service in Mount Airy.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

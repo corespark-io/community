@@ -1,0 +1,13 @@
+{
+  "name": "Veteran Employment Consultant (Mount Airy)",
+  "category": "employment",
+  "counties": [
+    "NC_SURRY"
+  ],
+  "phone": "336-786-4169",
+  "hours": "Monday-Friday 8:00 AM-5:00 PM",
+  "description": "Employment help for veterans. On call.",
+  "source": {
+    "name": "Helping Hands Foundation of Surry County"
+  }
+}

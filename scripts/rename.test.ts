@@ -43,7 +43,7 @@ test("built pages use Blue Ridge Help, the new domain and the new copyright", ()
   for (const f of htmlFiles(dist)) if (OLD_NAME_BUILT.test(read(f))) offenders.push(f.replace(dist, ""));
   assert.deepEqual(offenders, []);
   const home = read(`${dist}/index.html`);
-  assert.match(home, /<title>Welcome \| Blue Ridge Help<\/title>/);
+  assert.match(home, /<title>Free Food, Housing &amp; Recovery Help in NW NC &amp; SW VA \| Blue Ridge Help<\/title>/);
   assert.match(home, /<link rel="canonical" href="https:\/\/blueridgehelp\.org\/"/);
   assert.match(home, /&copy; \d{4} Blue Ridge Help|© \d{4} Blue Ridge Help/);
 });

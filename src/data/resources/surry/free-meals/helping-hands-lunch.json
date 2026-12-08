@@ -1,5 +1,5 @@
 {
-  "name": "Helping Hands Lunch",
+  "name": "Helping Hands Foundation Lunch",
   "category": "free-meals",
   "counties": [
     "NC_SURRY"
@@ -7,7 +7,7 @@
   "address": "227 Rockford St., Mount Airy, NC",
   "phone": "336-673-0215",
   "hours": "Mondays and Thursdays 11:30 AM-2:30 PM",
-  "description": "Free lunch.",
+  "description": "Free lunch. Call to confirm days and times.",
   "source": {
     "name": "Surry County Office of Substance Abuse Recovery"
   }

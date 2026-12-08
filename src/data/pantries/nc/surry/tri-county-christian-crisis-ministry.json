@@ -4,7 +4,9 @@
   "id": "",
   "location": {
     "physical": "290 North Bridge St., Elkin, NC 28621",
-    "mailing": "290 North Bridge St., Elkin, NC 28621"
+    "mailing": "290 North Bridge St., Elkin, NC 28621",
+    "latitude": 36.24790714740304,
+    "longitude": -80.85144721215569
   },
   "contact": {
     "website": "https://www.tricountyccc.org/",

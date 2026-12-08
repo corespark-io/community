@@ -1,5 +1,5 @@
 {
-  "name": "Helping Hands of Surry",
+  "name": "Helping Hands Foundation of Surry County",
   "category": "clothing-household",
   "counties": [
     "NC_SURRY"
@@ -7,9 +7,10 @@
   "address": "227 Rockford St., Mount Airy, NC",
   "phone": "336-673-0215",
   "hours": "Monday-Friday 9:00 AM-3:00 PM",
-  "description": "Food, clothing and toiletry assistance, plus utility assistance and job assistance, for residents of Surry County.",
+  "description": "Food, clothing and toiletry assistance, plus utility assistance and job assistance, for residents of Surry County. Call to confirm hours and services.",
   "eligibilityNotes": "Eligible every two months. Bring ID and Social Security cards for all family members.",
   "source": {
     "name": "Surry County Office of Substance Abuse Recovery"
-  }
+  },
+  "website": "https://helpinghandsofsurry.org/"
 }

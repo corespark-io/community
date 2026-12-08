@@ -75,9 +75,6 @@ const clientData = {
 </Layout>
 
 <script define:vars={{ clientData }}>
-  const githubIssueBaseURL =
-    "https://github.com/corespark-io/community/issues/";
-
   function getQueryParam(param) {
     const urlParams = new URLSearchParams(window.location.search);
     return urlParams.get(param);
@@ -224,7 +221,6 @@ const clientData = {
                     <span class="report-type ${typeClass}">${displayType}</span>
                 </div>
                 <p class="report-details">${report.details}</p>
-                ${report.issue ? `<small class="report-github-issue">GitHub Issue: <a href="${githubIssueBaseURL}${report.issue}" target="_blank">#${report.issue}</a></small><br>` : ""}
                 ${report.notes ? `<small class="report-admin-notes">Admin Notes: ${report.notes}</small>` : ""}
                 <small class="report-submitter">Submitted by: ${report.submitted_by} on ${new Date(report.submitted_on).toDateString()}</small>
             </li>`;
@@ -323,7 +319,6 @@ const clientData = {
                  <h3>Report Member</h3>
                  <p>If you believe this member is violating community guidelines, report them below:</p>
                  <ul>
-                    <li><a href="https://github.com/corespark-io/community/issues/new?template=member_report.md&title=[MEMBER REPORT] ${encodeURIComponent(data.name)}&body=Member%20ID:%20${encodeURIComponent(data.id)}" target="_blank">GitHub Issue</a></li>
                     <li><a href="mailto:community-member-reports@corespark.io?subject=[Member%20Report]:%20${data.name}" target="_blank">Email</a></li>
                  </ul>
             </div>
